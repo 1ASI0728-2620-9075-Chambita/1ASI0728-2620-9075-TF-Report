@@ -53,7 +53,7 @@
 | 2.0 | 2026-10-29 | Equipo` | `<Adición de Capítulo V y VI (entrega TP1)>` |
 | 2.1 | 2026-11-14 | Equipo | Incorporación del asistente de IA por retroalimentación del docente: hipótesis H7, términos del dominio, epic EP12 (US39–US42, TS28–TS31), backlog, bounded context Assistance y su diseño en los Capítulos IV–VI. |
 | 3.0 | 2026-11-15 | Equipo | Adición del Capítulo VII con el Sprint 1 (entrega TB2): Software Configuration Management, Sprint Planning y Sprint Backlog, evidencias de desarrollo, pruebas, ejecución, documentación de servicios, despliegue y colaboración, diseño de las entrevistas de validación, formato de evaluación heurística y guion del video About-the-Product. Ajuste de la descripción del despliegue en 4.3.5 (`Dockerfile`, región São Paulo). |
-| 4.0 | `<YYYY-MM-DD>` | `<Autor>` | `<Versión final: Sprint 2, conclusiones, bibliografía y anexos (entrega TF1)>` |
+| 4.0 | 2026-12-03 | Equipo | Versión final (entrega TF1): Sprint 2 del Capítulo VII con Chambita IA y el certificado en Ethereum Sepolia; cambio del proveedor de IA de Claude Haiku a Gemini (Google AI Studio) en los Capítulos III–V; distribución del APK por GitHub Releases; variables de entorno de producción en 7.1.4; Student Outcome de TF1; conclusiones y recomendaciones. |
 
 > Registrar como modificación relevante: adición o eliminación de secciones, y correcciones o mejoras por feedback del docente o autocrítica del equipo. Debe ser coherente con *Project Report Collaboration Insights*.
 
@@ -84,7 +84,12 @@ Para el TB2 el informe se amplió con el Capítulo VII. Las evidencias del Sprin
 | Historial de commits por integrante | `<Captura>` |
 
 ## TF1
-`<Por completar>`
+Para el TF1 el informe se completó con el Sprint 2 del Capítulo VII, las conclusiones y el Student Outcome final. Las tablas de commits se generaron desde el historial de los seis repositorios, los despliegues desde Vercel y las respuestas de la IA se copiaron de las llamadas reales a la API en producción. El cambio de proveedor de IA (de Claude Haiku a Gemini por su capa gratuita) se reflejó en los Capítulos III, IV y V. `<Completar con el reparto de secciones del informe entre los integrantes y las capturas de Insights del repositorio del informe>`
+
+| Evidencia | Captura |
+|-----------|---------|
+| Contributors / Insights del repositorio del informe | `<Captura>` |
+| Historial de commits por integrante | `<Captura>` |
 
 <div style="page-break-after: always;"></div>
 
@@ -310,8 +315,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 |---------------------|---------------------|--------------|
-| Comunica oralmente sus ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería. | **Gonza Morales, Anderson**<br>TB1: Expuso el perfil de la startup Chambita Labs y el EventStorming, y coordinó las reuniones del equipo para repartir y revisar los capítulos.<br>TP1: Explicó los bounded contexts Engagements, Payments y Reputation con el recorrido de una contratación: pago retenido, entrega, aprobación y calificación.<br>TB2: Expone el ciclo de contratación, pago simulado y calificación funcionando en la aplicación web, y coordina el guion del video About-the-Product.<br>**Guerrero Tomas, Nelson**<br>TB1: Expuso la problemática con el análisis 5W2H, el Lean UX Process y los User Personas Valeria Rojas y Rosa Huamán.<br>TP1: Explicó el diseño de Certification (certificado no transferible y verificación sin datos personales) y el prototipo de la aplicación móvil.<br>TB2: Presenta la propuesta de asistente de IA (Chambita IA), que responde a la retroalimentación del docente, y demuestra la emisión de certificados y su verificación en el portal.<br>**Gutierrez Tume, Stanley Jeremy**<br>TB1: Expuso el análisis competitivo frente a Workana, Fiverr y Tasky y las estrategias para diferenciar a Chambita.<br>TP1: Explicó el bounded context Projects y el prototipo web con el flujo de Rosa para publicar un proyecto y elegir una propuesta.<br>TB2: Demuestra la publicación de proyectos en la web y la búsqueda y el envío de propuestas en la aplicación móvil.<br>**Tasayco Almonacid, Rafael Augusto**<br>TB1: Expuso los segmentos objetivo con estadísticas de INEI y PRODUCE y los criterios de protección de datos personales (Ley N.° 29733).<br>TP1: Explicó los bounded contexts IAM, Profiles y Notifications, con énfasis en el control de acceso por roles y JWT.<br>TB2: Demuestra el registro con correo institucional, el código de verificación y el inicio de sesión, y explica qué falta para enviar correos en producción.<br>**Mio Mejia, Andy Alejandro**<br>TB1: Expuso los drivers de arquitectura del Attribute-Driven Design y los escenarios To-Be.<br>TP1: Presentó la guía de estilos y el diseño de la landing page, incluida la decisión de color para cumplir el contraste AA.<br>TB2: Presenta la landing page desplegada y explica su internacionalización (inglés y español) y accesibilidad. | **TB1:** Al exponer el problema, los segmentos y la arquitectura inicial, adaptamos el lenguaje al público: datos y personas para explicar el negocio, y ADD y DDD para sustentar las decisiones técnicas ante el docente.<br>**TP1:** Explicar el diseño táctico y los prototipos siguiendo el recorrido de una persona (Valeria o Rosa) hizo que el diseño se entendiera sin recorrer cada diagrama.<br>**TB2:** Mostrar el producto funcionando en producción resulta más claro que describirlo. Responder a la retroalimentación del docente con una propuesta concreta y señalar con transparencia lo pendiente (correo SMTP y despliegue del contrato) da objetividad a la exposición. |
-| Comunica en forma escrita ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería. | **Gonza Morales, Anderson**<br>TB1: Redactó 1.1 Startup Profile y la sección 4.2 de diseño estratégico (EventStorming, Bounded Context Canvases y Context Mapping).<br>TP1: Redactó 5.4 Engagements, 5.5 Payments y 5.6 Reputation, con sus diagramas de clases y de base de datos.<br>TB2: Documentó en el Sprint Backlog las tareas TK-20 a TK-30 y los escenarios de prueba de TS06, TS08 y TS09, y mantiene el registro de versiones del informe.<br>**Guerrero Tomas, Nelson**<br>TB1: Redactó 1.2 Solution Profile, 2.2–2.3 Entrevistas y Needfinding, 3.2 User Stories y 3.4 Product Backlog.<br>TP1: Redactó 5.7 Certification y 6.4–6.5, el diseño y prototipado de la aplicación móvil.<br>TB2: Incorporó el asistente de IA en los Capítulos I–VI (H7, EP12, bounded context Assistance) y redactó el Capítulo VII: configuración, despliegue, evidencias del Sprint 1 y documentación de servicios.<br>**Gutierrez Tume, Stanley Jeremy**<br>TB1: Redactó 2.1 Competidores y los diagramas C4 de 4.3 en Structurizr (System Landscape, Context y Container).<br>TP1: Redactó 5.3 Projects y 6.6–6.7, el diseño y prototipado de la aplicación web.<br>TB2: Documentó las tareas TK-11 a TK-19 y escribió en Gherkin los escenarios de aceptación de TS04 y TS05.<br>**Tasayco Almonacid, Rafael Augusto**<br>TB1: Redactó 1.3 Segmentos objetivo, 2.4 Ubiquitous Language y los escenarios de seguridad y privacidad de 4.1.<br>TP1: Redactó 5.1 IAM, 5.2 Profiles, 5.8 Notifications y 6.2 Information Architecture.<br>TB2: Documentó las tareas TK-41 a TK-52 y los endpoints de autenticación y perfiles en la especificación OpenAPI.<br>**Mio Mejia, Andy Alejandro**<br>TB1: Redactó 3.1 To-Be Scenario Mapping, 3.3 Impact Mapping y 4.1 Attribute-Driven Design.<br>TP1: Redactó 6.1 Style Guidelines y 6.3 Landing Page UI Design.<br>TB2: Documentó las tareas TK-01 a TK-10 y redactó los términos y la política de privacidad de la landing page en inglés y español, en un lenguaje claro para el usuario final. | **TB1:** Sustentar el problema con fuentes verificables (INEI, PRODUCE, ManpowerGroup, GEM) citadas en APA dio objetividad al informe, y el Ubiquitous Language unificó los términos del negocio y del equipo técnico.<br>**TP1:** Usar notaciones estándar (C4, UML y diagramas de base de datos) y una guía de estilos común permitió que el diseño se lea igual por desarrolladores y diseñadores.<br>**TB2:** Las convenciones de GitFlow y Conventional Commits, la documentación OpenAPI y las evidencias tomadas de los repositorios y despliegues reales hacen que lo escrito sea verificable. Los términos y condiciones en lenguaje claro comunican al usuario final cómo se usan sus datos. |
+| Comunica oralmente sus ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería. | **Gonza Morales, Anderson**<br>TB1: Expuso el perfil de la startup Chambita Labs y el EventStorming, y coordinó las reuniones del equipo para repartir y revisar los capítulos.<br>TP1: Explicó los bounded contexts Engagements, Payments y Reputation con el recorrido de una contratación: pago retenido, entrega, aprobación y calificación.<br>TB2: Expone el ciclo de contratación, pago simulado y calificación funcionando en la aplicación web, y coordina el guion del video About-the-Product.<br>TF1: Expone el análisis de propuestas por eventos y la degradación elegante: el cliente ve el puntaje de ajuste aunque el modelo no responda.<br>**Guerrero Tomas, Nelson**<br>TB1: Expuso la problemática con el análisis 5W2H, el Lean UX Process y los User Personas Valeria Rojas y Rosa Huamán.<br>TP1: Explicó el diseño de Certification (certificado no transferible y verificación sin datos personales) y el prototipo de la aplicación móvil.<br>TB2: Presenta la propuesta de asistente de IA (Chambita IA), que responde a la retroalimentación del docente, y demuestra la emisión de certificados y su verificación en el portal.<br>TF1: Explica cómo la IA y la blockchain resuelven el problema: demuestra el certificado emitido en Ethereum Sepolia y verificado en el portal, y el LLM Gateway que permitió pasar a Gemini sin tocar el dominio.<br>**Gutierrez Tume, Stanley Jeremy**<br>TB1: Expuso el análisis competitivo frente a Workana, Fiverr y Tasky y las estrategias para diferenciar a Chambita.<br>TP1: Explicó el bounded context Projects y el prototipo web con el flujo de Rosa para publicar un proyecto y elegir una propuesta.<br>TB2: Demuestra la publicación de proyectos en la web y la búsqueda y el envío de propuestas en la aplicación móvil.<br>TF1: Demuestra en la web el borrador de proyecto con IA y la lista de propuestas ordenada por ajuste con el resumen de la IA.<br>**Tasayco Almonacid, Rafael Augusto**<br>TB1: Expuso los segmentos objetivo con estadísticas de INEI y PRODUCE y los criterios de protección de datos personales (Ley N.° 29733).<br>TP1: Explicó los bounded contexts IAM, Profiles y Notifications, con énfasis en el control de acceso por roles y JWT.<br>TB2: Demuestra el registro con correo institucional, el código de verificación y el inicio de sesión, y explica qué falta para enviar correos en producción.<br>TF1: Demuestra en la aplicación móvil el coach de propuestas y las recomendaciones al no ser elegido, y el registro con el código enviado por correo.<br>**Mio Mejia, Andy Alejandro**<br>TB1: Expuso los drivers de arquitectura del Attribute-Driven Design y los escenarios To-Be.<br>TP1: Presentó la guía de estilos y el diseño de la landing page, incluida la decisión de color para cumplir el contraste AA.<br>TB2: Presenta la landing page desplegada y explica su internacionalización (inglés y español) y accesibilidad.<br>TF1: Presenta las pruebas automatizadas del asistente, la descarga del APK desde la landing page y el cierre del proyecto con las conclusiones. | **TB1:** Al exponer el problema, los segmentos y la arquitectura inicial, adaptamos el lenguaje al público: datos y personas para explicar el negocio, y ADD y DDD para sustentar las decisiones técnicas ante el docente.<br>**TP1:** Explicar el diseño táctico y los prototipos siguiendo el recorrido de una persona (Valeria o Rosa) hizo que el diseño se entendiera sin recorrer cada diagrama.<br>**TB2:** Mostrar el producto funcionando en producción resulta más claro que describirlo. Responder a la retroalimentación del docente con una propuesta concreta y señalar con transparencia lo pendiente (correo SMTP y despliegue del contrato) da objetividad a la exposición.<br>**TF1:** Explicar en qué parte del producto actúa cada tecnología emergente (la IA sugiere y el usuario decide; la blockchain acredita sin datos personales) ayuda a que el público no técnico entienda su valor. |
+| Comunica en forma escrita ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería. | **Gonza Morales, Anderson**<br>TB1: Redactó 1.1 Startup Profile y la sección 4.2 de diseño estratégico (EventStorming, Bounded Context Canvases y Context Mapping).<br>TP1: Redactó 5.4 Engagements, 5.5 Payments y 5.6 Reputation, con sus diagramas de clases y de base de datos.<br>TB2: Documentó en el Sprint Backlog las tareas TK-20 a TK-30 y los escenarios de prueba de TS06, TS08 y TS09, y mantiene el registro de versiones del informe.<br>TF1: Documentó en el Sprint Backlog 2 el modelo de dominio de Assistance y el análisis por eventos (TK-57, TK-61 y TK-62) y la habilitación de Supabase Storage.<br>**Guerrero Tomas, Nelson**<br>TB1: Redactó 1.2 Solution Profile, 2.2–2.3 Entrevistas y Needfinding, 3.2 User Stories y 3.4 Product Backlog.<br>TP1: Redactó 5.7 Certification y 6.4–6.5, el diseño y prototipado de la aplicación móvil.<br>TB2: Incorporó el asistente de IA en los Capítulos I–VI (H7, EP12, bounded context Assistance) y redactó el Capítulo VII: configuración, despliegue, evidencias del Sprint 1 y documentación de servicios.<br>TF1: Redactó el Sprint 2 del Capítulo VII con evidencias de producción, actualizó los Capítulos III–V por el cambio a Gemini y documentó el despliegue del contrato en Sepolia.<br>**Gutierrez Tume, Stanley Jeremy**<br>TB1: Redactó 2.1 Competidores y los diagramas C4 de 4.3 en Structurizr (System Landscape, Context y Container).<br>TP1: Redactó 5.3 Projects y 6.6–6.7, el diseño y prototipado de la aplicación web.<br>TB2: Documentó las tareas TK-11 a TK-19 y escribió en Gherkin los escenarios de aceptación de TS04 y TS05.<br>TF1: Documentó las tareas del asistente en la aplicación web (TK-58, TK-60 y TK-63) y la ejecución de D03 y D04 en producción.<br>**Tasayco Almonacid, Rafael Augusto**<br>TB1: Redactó 1.3 Segmentos objetivo, 2.4 Ubiquitous Language y los escenarios de seguridad y privacidad de 4.1.<br>TP1: Redactó 5.1 IAM, 5.2 Profiles, 5.8 Notifications y 6.2 Information Architecture.<br>TB2: Documentó las tareas TK-41 a TK-52 y los endpoints de autenticación y perfiles en la especificación OpenAPI.<br>TF1: Documentó el coach de propuestas y sus endpoints (TK-64 a TK-66), el correo SMTP en producción y la corrección de Swagger.<br>**Mio Mejia, Andy Alejandro**<br>TB1: Redactó 3.1 To-Be Scenario Mapping, 3.3 Impact Mapping y 4.1 Attribute-Driven Design.<br>TP1: Redactó 6.1 Style Guidelines y 6.3 Landing Page UI Design.<br>TB2: Documentó las tareas TK-01 a TK-10 y redactó los términos y la política de privacidad de la landing page en inglés y español, en un lenguaje claro para el usuario final.<br>TF1: Documentó las pruebas del asistente (TK-67), la configuración de Gemini (TK-68) y la distribución del APK en GitHub Releases, y consolidó las conclusiones. | **TB1:** Sustentar el problema con fuentes verificables (INEI, PRODUCE, ManpowerGroup, GEM) citadas en APA dio objetividad al informe, y el Ubiquitous Language unificó los términos del negocio y del equipo técnico.<br>**TP1:** Usar notaciones estándar (C4, UML y diagramas de base de datos) y una guía de estilos común permitió que el diseño se lea igual por desarrolladores y diseñadores.<br>**TB2:** Las convenciones de GitFlow y Conventional Commits, la documentación OpenAPI y las evidencias tomadas de los repositorios y despliegues reales hacen que lo escrito sea verificable. Los términos y condiciones en lenguaje claro comunican al usuario final cómo se usan sus datos.<br>**TF1:** Las tablas de evidencias se generaron desde los repositorios y los despliegues, y las respuestas de la IA se muestran tal como salieron en producción; así el informe describe lo que el producto hace de verdad. |
 
 <div style="page-break-after: always;"></div>
 
@@ -903,7 +908,7 @@ Organizamos los requisitos en 12 epics que siguen las fases de los To-Be Scenari
 | TS28 | API de borradores de proyecto | Como Developer, deseo un endpoint que convierta una descripción libre en un borrador de proyecto estructurado para que la aplicación web lo use en el formulario de publicación. | **Escenario 1: Borrador**<br>Dado que el token pertenece a un cliente<br>Cuando el Developer envía POST /api/v1/assistant/project-drafts con una descripción<br>Entonces la API responde 200 OK con título, descripción, categoría, entregables, habilidades, rango de presupuesto y plazo sugeridos, sin crear el proyecto.<br>**Escenario 2: Descripción insuficiente**<br>Dado que la descripción no tiene información suficiente<br>Cuando el Developer envía POST /api/v1/assistant/project-drafts<br>Entonces la API responde 422 Unprocessable Entity con preguntas guía.<br>**Escenario 3: Cuota superada**<br>Dado que el usuario superó su cuota diaria del asistente<br>Cuando el Developer envía la solicitud<br>Entonces la API responde 429 Too Many Requests.<br>**Escenario 4: Modelo no disponible**<br>Dado que el modelo de lenguaje no responde<br>Cuando el Developer envía la solicitud<br>Entonces la API responde 503 Service Unavailable y POST /api/v1/projects sigue funcionando con normalidad. | EP12 |
 | TS29 | Análisis de propuestas por eventos | Como Developer, deseo que Assistance analice cada propuesta al recibir el evento Proposal Submitted para que el cliente vea el puntaje de ajuste sin esperar. | **Escenario 1: Análisis**<br>Dado que Projects publicó el evento Proposal Submitted<br>Cuando Assistance procesa el evento<br>Entonces calcula el puntaje de ajuste con reglas, pide al modelo el resumen y las razones, guarda el análisis en estado COMPLETED y publica el evento Proposal Insight Generated.<br>**Escenario 2: Consulta**<br>Dado que el token pertenece al cliente dueño del proyecto<br>Cuando el Developer envía GET /api/v1/assistant/projects/{projectId}/proposal-insights?sort=fit<br>Entonces la API responde 200 OK con los análisis ordenados por puntaje; con el token de otro usuario responde 403 Forbidden.<br>**Escenario 3: Falla del modelo**<br>Dado que el modelo no responde después de tres reintentos<br>Cuando Assistance procesa el evento<br>Entonces guarda el análisis en estado PARTIAL, con el puntaje calculado y sin resumen.<br>**Escenario 4: Evento duplicado**<br>Dado que la propuesta ya tiene un análisis<br>Cuando llega otra vez el evento Proposal Submitted<br>Entonces no se genera un segundo análisis. | EP12 |
 | TS30 | API del coach de propuestas | Como Developer, deseo endpoints y un manejador de eventos para que el coach revise propuestas antes de enviarlas y genere recomendaciones cuando no son elegidas. | **Escenario 1: Revisión**<br>Dado que el token pertenece a un estudiante y el proyecto está abierto<br>Cuando el Developer envía POST /api/v1/assistant/proposal-reviews con el proyecto, el precio, el plazo y el mensaje<br>Entonces la API responde 200 OK con sugerencias, sin registrar la propuesta.<br>**Escenario 2: Recomendaciones**<br>Dado que Projects publicó el evento Proposal Declined<br>Cuando Assistance procesa el evento<br>Entonces genera las recomendaciones, las guarda y publica el evento Proposal Feedback Generated para que Notifications avise al estudiante.<br>**Escenario 3: Consulta**<br>Dado que la propuesta tiene recomendaciones<br>Cuando el Developer envía GET /api/v1/assistant/proposals/{proposalId}/feedback<br>Entonces la API responde 200 OK con el token del estudiante autor; con el token de otro usuario responde 403 Forbidden. | EP12 |
-| TS31 | Integración con el modelo de lenguaje | Como Developer, deseo integrar la API de Claude (modelo Haiku) mediante un gateway en la capa de infraestructura para usar IA de forma segura, controlada y reemplazable. | **Escenario 1: Salida estructurada**<br>Dado que Assistance envía una solicitud al modelo<br>Cuando el modelo responde<br>Entonces la respuesta se valida contra un esquema JSON y, si no cumple, se reintenta una vez antes de reportar el error.<br>**Escenario 2: Sin datos personales**<br>Dado que se arma la solicitud al modelo<br>Cuando se revisa su contenido<br>Entonces no incluye nombres, correos, teléfonos ni identificadores de usuario, y los datos de contacto escritos en el texto libre se enmascaran.<br>**Escenario 3: Registro y cuota**<br>Dado que se completa una llamada al modelo<br>Cuando se registra la interacción<br>Entonces se guardan la versión del prompt, los tokens usados y la latencia, sin el texto enviado, y se descuenta de la cuota diaria del usuario.<br>**Escenario 4: Tiempo de espera**<br>Dado que el modelo no responde en 20 segundos<br>Cuando vence el plazo<br>Entonces el gateway cancela la solicitud y devuelve un error controlado. | EP12 |
+| TS31 | Integración con el modelo de lenguaje | Como Developer, deseo integrar la API de Gemini de Google AI Studio (modelo Gemini 3.5 Flash-Lite) mediante un gateway en la capa de infraestructura para usar IA de forma segura, controlada y reemplazable. | **Escenario 1: Salida estructurada**<br>Dado que Assistance envía una solicitud al modelo<br>Cuando el modelo responde<br>Entonces la respuesta se valida contra un esquema JSON y, si no cumple, se reintenta una vez antes de reportar el error.<br>**Escenario 2: Sin datos personales**<br>Dado que se arma la solicitud al modelo<br>Cuando se revisa su contenido<br>Entonces no incluye nombres, correos, teléfonos ni identificadores de usuario, y los datos de contacto escritos en el texto libre se enmascaran.<br>**Escenario 3: Registro y cuota**<br>Dado que se completa una llamada al modelo<br>Cuando se registra la interacción<br>Entonces se guardan la versión del prompt, los tokens usados y la latencia, sin el texto enviado, y se descuenta de la cuota diaria del usuario.<br>**Escenario 4: Tiempo de espera**<br>Dado que el modelo no responde en 20 segundos<br>Cuando vence el plazo<br>Entonces el gateway cancela la solicitud y devuelve un error controlado. | EP12 |
 
 ## 3.3. Impact Mapping
 
@@ -990,7 +995,7 @@ La estimación usa story points de la serie 1, 2, 3, 5 y 8, según el esfuerzo r
 | 33 | US15 | Ver perfil de un estudiante | Como cliente, deseo ver el perfil de un estudiante con su portafolio, calificaciones y certificados para decidir si lo contrato. | 3 |
 | 34 | TS03 | API de perfiles y portafolio | Como Developer, deseo endpoints de perfiles y portafolio para que las aplicaciones muestren el talento de los estudiantes. | 3 |
 | 35 | US20 | Revisar y ordenar propuestas | Como cliente, deseo ordenar y descartar propuestas para elegir sin abrumarme. | 3 |
-| 36 | TS31 | Integración con el modelo de lenguaje | Como Developer, deseo integrar la API de Claude (modelo Haiku) mediante un gateway en la capa de infraestructura para usar IA de forma segura, controlada y reemplazable. | 5 |
+| 36 | TS31 | Integración con el modelo de lenguaje | Como Developer, deseo integrar la API de Gemini de Google AI Studio (modelo Gemini 3.5 Flash-Lite) mediante un gateway en la capa de infraestructura para usar IA de forma segura, controlada y reemplazable. | 5 |
 | 37 | US39 | Redactar un proyecto con el asistente | Como cliente, deseo describir mi necesidad con mis palabras y recibir un borrador de proyecto para publicarlo sin saber redactar un requerimiento. | 3 |
 | 38 | TS28 | API de borradores de proyecto | Como Developer, deseo un endpoint que convierta una descripción libre en un borrador de proyecto estructurado para que la aplicación web lo use en el formulario de publicación. | 3 |
 | 39 | US40 | Ver el análisis de cada propuesta | Como cliente, deseo ver un puntaje de ajuste, un resumen y las razones de cada propuesta para elegir sin abrumarme. | 5 |
@@ -1098,7 +1103,7 @@ Las restricciones vienen del curso (frameworks, open source, internacionalizaci�
 | TS25 | Servicio externo de terceros | Como Developer, deseo acceder a la red Sepolia mediante el proveedor RPC Alchemy para integrar un servicio externo confiable. | **Escenario 1: Conexión a la red**<br>Dado que el backend o el portal necesitan la red<br>Cuando envían una solicitud JSON-RPC a Alchemy<br>Entonces reciben la respuesta de Sepolia.<br>**Escenario 2: Credenciales protegidas**<br>Dado que se configuran la API key de Alchemy y la llave de la cuenta emisora<br>Cuando se revisan los repositorios<br>Entonces ninguna está en el código: ambas son variables de entorno cifradas de Vercel. | EP09 |
 | TS26 | Gestión del código fuente | Como Developer, deseo un repositorio por producto en una organización de GitHub para trabajar con GitFlow y Conventional Commits. | **Escenario 1: Repositorios**<br>Dado que el equipo crea un producto<br>Cuando lo registra en GitHub<br>Entonces tiene su propio repositorio con las ramas main y develop.<br>**Escenario 2: Commits**<br>Dado que un integrante registra un cambio<br>Cuando hace commit<br>Entonces el mensaje sigue Conventional Commits. | — |
 | TS27 | Plazo del proyecto | Como Developer, deseo entregar la solución en dos sprints para cumplir el cronograma del curso. | **Escenario 1: Primer sprint**<br>Dado que termina el Sprint 1 (semana 12)<br>Cuando se revisan los productos<br>Entonces todos tienen una primera versión desplegada.<br>**Escenario 2: Segundo sprint**<br>Dado que termina el Sprint 2 (semana 15)<br>Cuando se revisan los productos<br>Entonces la versión final está desplegada. | — |
-| TS32 | Servicio de IA externo | Como Developer, deseo usar la API de Claude con el modelo Haiku, detrás de un gateway, para incorporar IA sin entrenar ni alojar modelos propios. | **Escenario 1: Proveedor reemplazable**<br>Dado que el asistente necesita un modelo de lenguaje<br>Cuando se revisa el módulo Assistance<br>Entonces solo el LLM Gateway conoce la API de Claude y el resto del módulo depende de una interfaz.<br>**Escenario 2: Credencial protegida**<br>Dado que se configura la API key del proveedor<br>Cuando se revisan los repositorios<br>Entonces la clave no está en el código: es una variable de entorno cifrada de Vercel.<br>**Escenario 3: Código abierto**<br>Dado que el gateway llama al proveedor<br>Cuando se revisan sus dependencias<br>Entonces usa Spring RestClient y Jackson, ambos open source. | EP12 |
+| TS32 | Servicio de IA externo | Como Developer, deseo usar la API de Gemini de Google AI Studio con el modelo Gemini 3.5 Flash-Lite, detrás de un gateway, para incorporar IA sin entrenar ni alojar modelos propios. | **Escenario 1: Proveedor reemplazable**<br>Dado que el asistente necesita un modelo de lenguaje<br>Cuando se revisa el módulo Assistance<br>Entonces solo el LLM Gateway conoce la API de Gemini y el resto del módulo depende de una interfaz.<br>**Escenario 2: Credencial protegida**<br>Dado que se configura la API key del proveedor<br>Cuando se revisan los repositorios<br>Entonces la clave no está en el código: es una variable de entorno cifrada de Vercel.<br>**Escenario 3: Código abierto**<br>Dado que el gateway llama al proveedor<br>Cuando se revisan sus dependencias<br>Entonces usa Spring RestClient y Jackson, ambos open source. | EP12 |
 
 ### 4.1.3. Architectural Drivers Backlog
 
@@ -1135,7 +1140,7 @@ El backlog resulta del Quality Attribute Workshop del equipo. Partimos de las hi
 | TS17 | Aplicación web con Angular | Web de clientes con Angular y Angular Material. | Medium | Medium |
 | TS22 | Componentes open source | Frameworks, librerías y base de datos open source. | Medium | Medium |
 | TS23 | Internacionalización y accesibilidad | en_US por defecto, es_419 y atributos ARIA. | Medium | Medium |
-| TS32 | Servicio de IA externo | API de Claude (Haiku) detrás de un gateway. | Medium | Low |
+| TS32 | Servicio de IA externo | API de Gemini (Gemini 3.5 Flash-Lite) detrás de un gateway. | Medium | Low |
 | TS26 | Gestión del código fuente | Un repositorio por producto, GitFlow y Conventional Commits. | Medium | Low |
 | TS19 | Landing page estática | HTML5, CSS3 y JavaScript. | Medium | Low |
 
@@ -1150,7 +1155,7 @@ Seguimos las etapas del Quality Attribute Workshop: presentación del negocio y 
 5. **Confiabilidad de la emisión** (QA03): usamos **eventos de dominio con registro de publicación** de Spring Modulith (Spring, s. f.) (patrón *transactional outbox*). Si el contenedor se apaga, el evento sigue en la base de datos y una tarea de Vercel Cron reintenta las emisiones pendientes.
 6. **Seguridad e integridad** (QA04, QA05, FD03): **JWT con autorización por propietario del recurso** con Spring Security, y una **máquina de estados del pago** que solo permite pasar de HELD a RELEASED una vez.
 7. **Despliegue y comunicación** (TS24, QA06, FD06): **contenedor serverless en Vercel** con optimizaciones de arranque de la JVM, y **polling** para mensajes y avisos, que funciona sin conexiones persistentes.
-8. **Asistente de IA** (FD07, QA10, QA11, QA12, TS32): creamos el módulo **Assistance**, que reacciona a los eventos de Projects en segundo plano y guarda sus resultados para consultarlos por polling. El **puntaje de ajuste se calcula con reglas en Java** y el modelo de lenguaje solo redacta el resumen, las razones y las sugerencias; así el orden es reproducible y no depende del modelo. Un **LLM Gateway** (anti-corruption layer) encapsula la API de Claude, valida la salida contra un esquema JSON, enmascara datos de contacto y aplica la cuota diaria y un tiempo límite de 20 s.
+8. **Asistente de IA** (FD07, QA10, QA11, QA12, TS32): creamos el módulo **Assistance**, que reacciona a los eventos de Projects en segundo plano y guarda sus resultados para consultarlos por polling. El **puntaje de ajuste se calcula con reglas en Java** y el modelo de lenguaje solo redacta el resumen, las razones y las sugerencias; así el orden es reproducible y no depende del modelo. Un **LLM Gateway** (anti-corruption layer) encapsula la API de Gemini, valida la salida contra un esquema JSON, enmascara datos de contacto y aplica la cuota diaria y un tiempo límite de 20 s.
 
 **Candidate Pattern Evaluation Matrix**
 
@@ -1164,7 +1169,7 @@ Seguimos las etapas del Quality Attribute Workshop: presentación del negocio y 
 | QA05 | Integridad de los pagos | **Máquina de estados del pago:** transiciones válidas y explícitas. | Hay que modelar cada estado. | **Bloqueo optimista:** evita escrituras concurrentes. | No impide por sí solo una doble liberación secuencial. | **Claves de idempotencia:** respuestas consistentes ante reintentos. | Requiere almacenar y limpiar claves. |
 | QA06 | Desempeño tras inactividad | **Contenedor serverless en Vercel:** costo cero sin tráfico y una sola plataforma. | Arranque en frío de la JVM. | **PaaS siempre encendido:** sin arranques en frío. | Costo fijo y otra plataforma. | **Máquina virtual propia:** control total. | Mantenimiento y seguridad a cargo del equipo. |
 | FD06 | Mensajería y avisos | **Polling:** simple y compatible con contenedores serverless. | Más solicitudes y avisos con algunos segundos de retraso. | **WebSocket:** tiempo real. | Requiere conexiones persistentes que el contenedor no garantiza. | **Push con FCM:** avisos con la app cerrada. | Servicio propietario y configuración adicional. |
-| FD07 | Asistente de IA | **Modelo de lenguaje vía API (Claude Haiku) y puntaje con reglas:** buena calidad de texto en español, sin infraestructura y con costo por uso. | Depende de un proveedor externo y tiene costo variable. | **Modelo open source autohospedado (por ejemplo, Llama con Ollama):** los datos no salen de la plataforma. | Requiere un servidor con GPU que no cabe en Vercel ni en el presupuesto. | **Solo reglas, sin modelo de lenguaje:** costo cero y resultados deterministas. | No puede redactar borradores, resúmenes ni recomendaciones. |
+| FD07 | Asistente de IA | **Modelo de lenguaje vía API (Gemini 3.5 Flash-Lite de Google AI Studio) y puntaje con reglas:** buena calidad de texto en español, sin infraestructura y con capa gratuita. | Depende de un proveedor externo y tiene costo variable. | **Modelo open source autohospedado (por ejemplo, Llama con Ollama):** los datos no salen de la plataforma. | Requiere un servidor con GPU que no cabe en Vercel ni en el presupuesto. | **Solo reglas, sin modelo de lenguaje:** costo cero y resultados deterministas. | No puede redactar borradores, resúmenes ni recomendaciones. |
 | QA10 | Disponibilidad ante fallas del modelo | **Procesamiento asíncrono con eventos:** la solicitud del usuario no espera al modelo y una falla no afecta el flujo principal. | El resultado llega unos segundos después. | **Llamada síncrona dentro de la solicitud:** el resultado llega en la misma respuesta. | Una falla o demora del modelo bloquea la publicación o la postulación. | **Cola de mensajes externa:** reintentos robustos. | Infraestructura adicional que el registro de eventos de Spring Modulith ya cubre. |
 
 ### 4.1.5. Quality Attribute Scenario Refinements
@@ -1248,7 +1253,7 @@ Al cerrar el workshop, priorizamos seis escenarios. Los tres primeros sostienen 
 | Relevant Quality Attributes | Disponibilidad, privacidad. |
 | **Scenario Components** — Stimulus | Un estudiante envía una propuesta y el cliente pide un borrador de proyecto. |
 | Stimulus Source | Estudiante y cliente. |
-| Environment | La API de Claude no responde o la cuota del proveedor se agotó. |
+| Environment | La API de Gemini no responde o la cuota del proveedor se agotó. |
 | Artifact (if known) | Módulos Projects y Assistance, LLM Gateway y registro de publicación de eventos. |
 | Response | La propuesta se registra igual; Assistance guarda el análisis en PARTIAL con el puntaje calculado. El borrador responde 503 y el cliente completa el formulario manualmente. |
 | Response Measure | 0 publicaciones o propuestas fallidas por causa del modelo; 100% de las propuestas con puntaje de ajuste. |
@@ -1381,7 +1386,7 @@ El mapa final usa estos patrones:
 - **Customer/Supplier:** cada etapa del negocio alimenta a la siguiente mediante eventos (Proposal Accepted, Engagement Completed, Student Reviewed, Certificate Issued). Assistance es cliente de Projects (Proposal Submitted, Proposal Declined y consulta de la propuesta) y de Profiles (habilidades, calificación y certificados del estudiante).
 - **Partnership:** Engagements y Payments coordinan juntos el pago y la entrega.
 - **Conformist:** Notifications consume los eventos tal como los publican los demás contextos, incluido Proposal Feedback Generated de Assistance.
-- **Anti-corruption Layer:** Certification se comunica con Ethereum mediante un adaptador con Web3j; del mismo modo, IAM usa un adaptador para el correo, Engagements y Profiles uno para Supabase Storage, y Assistance el LLM Gateway para la API de Claude.
+- **Anti-corruption Layer:** Certification se comunica con Ethereum mediante un adaptador con Web3j; del mismo modo, IAM usa un adaptador para el correo, Engagements y Profiles uno para Supabase Storage, y Assistance el LLM Gateway para la API de Gemini.
 - **Shared Kernel:** Projects, Engagements y Payments comparten tipos comunes mínimos.
 
 ![Context Map final](img/cap%204/context-map.png)
@@ -1392,7 +1397,7 @@ Representamos la arquitectura con C4 Model (Brown, s. f.). El modelo está escri
 
 ### 4.3.1. Software Architecture System Landscape Diagram
 
-Chambita es el único sistema propio de Chambita Labs. El landscape lo muestra junto a sus cuatro tipos de usuarios y los sistemas externos de los que depende: Alchemy para acceder a Sepolia, la API de Claude para el asistente de IA, el servicio de correo, Google Drive para distribuir el APK y Etherscan como explorador público.
+Chambita es el único sistema propio de Chambita Labs. El landscape lo muestra junto a sus cuatro tipos de usuarios y los sistemas externos de los que depende: Alchemy para acceder a Sepolia, la API de Gemini para el asistente de IA, el servicio de correo, GitHub Releases para distribuir el APK y Etherscan como explorador público.
 
 ![System Landscape Diagram](img/cap%204/c4-landscape.png)
 
@@ -1400,11 +1405,11 @@ Chambita es el único sistema propio de Chambita Labs. El landscape lo muestra j
 
 El sistema está al centro, rodeado de sus usuarios y de los sistemas externos:
 
-- **Visitante, estudiante y cliente** usan la landing page y sus aplicaciones; el estudiante descarga el APK desde Google Drive.
+- **Visitante, estudiante y cliente** usan la landing page y sus aplicaciones; el estudiante descarga el APK desde GitHub Releases.
 - **Reclutador** verifica certificados y puede consultar la transacción en Etherscan como respaldo.
 - **Alchemy** es el servicio externo de terceros que conecta a Chambita con Ethereum Sepolia.
 - **Servicio de correo** envía los códigos de verificación y los enlaces para restablecer la contraseña.
-- **API de Claude (Anthropic)** es el modelo de lenguaje del asistente de IA; solo recibe textos sin datos personales.
+- **API de Gemini (Google AI Studio)** es el modelo de lenguaje del asistente de IA; solo recibe textos sin datos personales.
 
 ![Context Diagram](img/cap%204/c4-context.png)
 
@@ -1423,7 +1428,7 @@ Chambita se compone de ocho containers:
 | File Storage | Supabase Storage | Imágenes del portafolio y archivos de entregas. |
 | Certificate Smart Contract | Solidity, ERC-721 (EIP-5192), OpenZeppelin | Emisión, revocación y verificación de certificados no transferibles. |
 
-Las aplicaciones web y móvil consumen la API con JSON sobre HTTPS; la app móvil consulta avisos y mensajes por polling. La API accede a PostgreSQL por JDBC mediante el pooler de Supabase, emite certificados con Web3j a través de Alchemy y llama a la API de Claude con Spring RestClient. El portal usa Ethers.js para leer el contrato por la misma vía, sin depender de la API. Vercel Cron invoca a diario las tareas programadas de la API.
+Las aplicaciones web y móvil consumen la API con JSON sobre HTTPS; la app móvil consulta avisos y mensajes por polling. La API accede a PostgreSQL por JDBC mediante el pooler de Supabase, emite certificados con Web3j a través de Alchemy y llama a la API de Gemini con Spring RestClient. El portal usa Ethers.js para leer el contrato por la misma vía, sin depender de la API. Vercel Cron invoca a diario las tareas programadas de la API.
 
 ![Container Diagram](img/cap%204/c4-containers.png)
 
@@ -1439,13 +1444,13 @@ La RESTful API es un monolito modular. La descomponemos en componentes y la pres
 
 ![Component Diagram 2: módulos y eventos de dominio](img/cap%204/c4-components-events.png)
 
-**Vista 3: persistencia e integraciones.** Cada módulo es dueño de sus tablas en PostgreSQL y las accede con Spring Data JPA. El Event Publication Registry de Spring Modulith guarda los eventos publicados para reintentarlos. Las integraciones externas pasan por gateways que funcionan como anti-corruption layer: Blockchain Gateway (Web3j hacia Alchemy), Mail Gateway (Spring Mail hacia SMTP), Storage Gateway (hacia Supabase Storage) y LLM Gateway (Spring RestClient hacia la API de Claude). Vercel Cron invoca una vez al día el Scheduled Jobs Endpoint para aprobar entregas vencidas, reintentar certificados pendientes, completar los análisis de propuestas pendientes y reenviar eventos incompletos.
+**Vista 3: persistencia e integraciones.** Cada módulo es dueño de sus tablas en PostgreSQL y las accede con Spring Data JPA. El Event Publication Registry de Spring Modulith guarda los eventos publicados para reintentarlos. Las integraciones externas pasan por gateways que funcionan como anti-corruption layer: Blockchain Gateway (Web3j hacia Alchemy), Mail Gateway (Spring Mail hacia SMTP), Storage Gateway (hacia Supabase Storage) y LLM Gateway (Spring RestClient hacia la API de Gemini). Vercel Cron invoca una vez al día el Scheduled Jobs Endpoint para aprobar entregas vencidas, reintentar certificados pendientes, completar los análisis de propuestas pendientes y reenviar eventos incompletos.
 
 ![Component Diagram 3: persistencia e integraciones](img/cap%204/c4-components-integrations.png)
 
 ### 4.3.5. Software Architecture Deployment Diagrams
 
-En producción, la landing page, la aplicación web y el portal se sirven desde la red de Vercel (Vercel, 2026; Vercel, s. f.). La API corre en un contenedor de Vercel construido desde el `Dockerfile` del repositorio (Eclipse Temurin JRE 21), en la región São Paulo (`gru1`) junto a la base de datos; escala a cero cuando no hay tráfico, y Vercel Cron invoca una vez al día las tareas programadas. PostgreSQL y Storage están en Supabase, región São Paulo, la más cercana a Lima. El contrato está desplegado en Ethereum Sepolia, la API de Claude se consume como servicio de Anthropic y la app móvil se instala en el celular del estudiante como APK.
+En producción, la landing page, la aplicación web y el portal se sirven desde la red de Vercel (Vercel, 2026; Vercel, s. f.). La API corre en un contenedor de Vercel construido desde el `Dockerfile` del repositorio (Eclipse Temurin JRE 21), en la región São Paulo (`gru1`) junto a la base de datos; escala a cero cuando no hay tráfico, y Vercel Cron invoca una vez al día las tareas programadas. PostgreSQL y Storage están en Supabase, región São Paulo, la más cercana a Lima. El contrato está desplegado en Ethereum Sepolia, la API de Gemini se consume como servicio de Google AI Studio y la app móvil se instala en el celular del estudiante como APK.
 
 ![Deployment Diagram](img/cap%204/c4-deployment.png)
 
@@ -2051,14 +2056,14 @@ Orienta a clientes y estudiantes con IA: genera borradores de proyecto, analiza 
 
 | Clase | Tipo | Propósito | Detalle |
 |-------|------|-----------|---------|
-| ClaudeLanguageModelService | Gateway (ACL) | LLM Gateway: implementa LanguageModelService con Spring RestClient sobre la API de Claude (modelo Haiku). | Salida JSON validada contra el esquema de cada funcionalidad; tiempo límite de 20 s; un reintento si la salida no es válida; la API key se lee de una variable de entorno cifrada de Vercel. |
+| GeminiLanguageModelService | Gateway (ACL) | LLM Gateway: implementa LanguageModelService con Spring RestClient sobre la API de Gemini de Google AI Studio (modelo Gemini 3.5 Flash-Lite). | Salida JSON validada contra el esquema de cada funcionalidad; tiempo límite de 20 s; un reintento si la salida no es válida; la API key se lee de una variable de entorno cifrada de Vercel. |
 | JpaProposalInsightRepository, JpaProposalFeedbackRepository, JpaAssistantUsageRepository, JpaAiInteractionRepository | Repositories (JPA) | Persistencia en el esquema assistance. | — |
 | prompts/*.txt | Recursos | Textos de las plantillas de prompt, versionados junto con el código. | — |
 | V1__create_assistance_schema.sql | Migration (Flyway) | Crea el esquema assistance y sus tablas. | — |
 
 ### 5.9.5. Bounded Context Software Architecture Component Level Diagrams
 
-El diagrama muestra cómo llegan las solicitudes a los controllers de Assistance, cómo los servicios de aplicación consultan a Projects y Profiles, cómo el LLM Gateway se comunica con la API de Claude y qué eventos consume y publica el contexto a través del Event Publication Registry.
+El diagrama muestra cómo llegan las solicitudes a los controllers de Assistance, cómo los servicios de aplicación consultan a Projects y Profiles, cómo el LLM Gateway se comunica con la API de Gemini y qué eventos consume y publica el contexto a través del Event Publication Registry.
 
 ![Component Diagram Assistance](img/cap%205/c4-component-assistance.png)
 
@@ -2620,7 +2625,7 @@ La configuración del software se gestiona con repositorios separados por produc
 | Software Deployment | Vercel | Hosting de la landing page, la aplicación web y la API (runtime de contenedores) con CI/CD desde GitHub y Vercel Cron. | https://vercel.com |
 | Software Deployment | Supabase | PostgreSQL gestionado (pooler de sesión y de transacciones) y Storage, región São Paulo. | https://supabase.com |
 | Software Deployment | Alchemy y Etherscan | Nodo RPC de Ethereum Sepolia y explorador de transacciones del contrato. | https://www.alchemy.com · https://sepolia.etherscan.io |
-| Software Deployment | Google Drive | Distribución del APK de la aplicación móvil. | https://drive.google.com |
+| Software Deployment | GitHub Releases | Distribución del APK de la aplicación móvil (`chambita.apk` en la última release). | https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Mobile-App/releases |
 | Software Documentation | GitHub (README.md por repositorio) y Markdown | Informe del proyecto y documentación de cada producto. | https://github.com/1ASI0728-2620-9075-Chambita |
 | Software Documentation | springdoc-openapi 3.2 y Swagger UI | Documentación OpenAPI 3.1 de la RESTful API. | https://chambita-web-services.vercel.app/swagger-ui.html |
 
@@ -2688,8 +2693,8 @@ Los productos se despliegan desde sus repositorios de GitHub. Vercel está conec
 1. Crear el proyecto `chambita-web-services`; Vercel construye el `Dockerfile` de la raíz (build con Maven sobre Temurin JDK 21 y ejecución del JAR extraído sobre Temurin JRE 21).
 2. `vercel.json` fija la región `gru1` (São Paulo), junto a la base de datos, y programa Vercel Cron a las 10:00 UTC sobre `/internal/jobs/daily`.
 3. El perfil `production` (variable `SPRING_PROFILES_ACTIVE` del contenedor) activa la inicialización diferida de beans, omite la validación del esquema por Hibernate y usa un pool de 3 conexiones, para arrancar dentro del límite de la plataforma (unos 28 s).
-4. Variables de entorno en Vercel: `DATABASE_URL` (pooler de transacciones, puerto 6543, `prepareThreshold=0`), `FLYWAY_DATABASE_URL` (pooler de sesión, puerto 5432), `DATABASE_USERNAME`, `CORS_ALLOWED_ORIGINS`, `SUPABASE_URL`, `SUPABASE_BUCKET`, `VERIFICATION_PORTAL_URL` y `SERVICE_FEE_RATE`, y como variables *sensitive* `DATABASE_PASSWORD`, `JWT_SECRET` y `CRON_SECRET`. Quedan por cargar `SUPABASE_SERVICE_KEY`, `SMTP_*`, `ALCHEMY_SEPOLIA_URL`, `ISSUER_PRIVATE_KEY` y `CERTIFICATE_CONTRACT_ADDRESS`.
-5. Al arrancar, Flyway crea un esquema por bounded context (`iam`, `profiles`, `projects`, `engagements`, `payments`, `reputation`, `certification`) y Spring Modulith crea el registro de publicación de eventos.
+4. Variables de entorno en Vercel: `DATABASE_URL` (pooler de transacciones, puerto 6543, `prepareThreshold=0`), `FLYWAY_DATABASE_URL` (pooler de sesión, puerto 5432), `DATABASE_USERNAME`, `CORS_ALLOWED_ORIGINS`, `SUPABASE_URL`, `SUPABASE_BUCKET`, `VERIFICATION_PORTAL_URL`, `SERVICE_FEE_RATE`, `CERTIFICATE_CONTRACT_ADDRESS`, `SMTP_HOST`, `SMTP_PORT`, `SMTP_USERNAME`, `MAIL_FROM` y `GEMINI_MODEL`, y como variables *sensitive* `DATABASE_PASSWORD`, `JWT_SECRET`, `CRON_SECRET`, `SUPABASE_SERVICE_KEY`, `ALCHEMY_SEPOLIA_URL`, `ISSUER_PRIVATE_KEY`, `SMTP_PASSWORD` (contraseña de aplicación de Gmail) y `GEMINI_API_KEY` (Google AI Studio). Sin `GEMINI_API_KEY` el asistente responde que no está disponible y el resto de la API funciona igual.
+5. Al arrancar, Flyway crea un esquema por bounded context (`iam`, `profiles`, `projects`, `engagements`, `payments`, `reputation`, `certification`, `assistance`) y Spring Modulith crea el registro de publicación de eventos.
 6. Cada push a `main` publica https://chambita-web-services.vercel.app.
 
 **Base de datos y almacenamiento (Supabase)**
@@ -2707,7 +2712,7 @@ Los productos se despliegan desde sus repositorios de GitHub. Vercel está conec
 
 **Mobile Application (APK)**
 1. Ejecutar `flutter build apk --release`; la URL de la API se toma de `--dart-define=API_BASE_URL` y por defecto apunta a producción.
-2. Publicar `app-release.apk` en Google Drive y enlazarlo desde la landing page.
+2. Publicar `app-release.apk` como `chambita.apk` en una release de GitHub (`gh release create vX.Y.Z`); la landing page enlaza `releases/latest/download/chambita.apk`, que siempre apunta a la última versión.
 
 ## 7.2. Solution Implementation
 
@@ -3134,13 +3139,421 @@ La participación del resto de integrantes en el Sprint 1 se refleja en el board
 ### 7.2.2. Sprint 2
 
 #### 7.2.2.1. Sprint Planning 2
+
+| Sprint # | Sprint 2 |
+|----------|----------|
+| **Sprint Planning Background** | |
+| Date | `<YYYY-MM-DD>` |
+| Time | `<HH:MM AM/PM>` |
+| Location | `<Lugar o enlace de la reunión virtual>` |
+| Prepared By | `<Integrante que redactó el acta>` |
+| Attendees (to planning meeting) | Gonza Morales, Anderson · Guerrero Tomas, Nelson · Gutierrez Tume, Stanley Jeremy · Tasayco Almonacid, Rafael Augusto · Mio Mejia, Andy Alejandro |
+| Sprint 1 Review Summary | Se desplegaron la landing page, la aplicación web y la RESTful API, y se implementaron la aplicación móvil, el portal de verificación y el contrato inteligente (34 historias, 112 story points). En producción se completó el ciclo publicar → postular → aceptar → pagar → entregar → aprobar → calificar. Quedaron pendientes seis work-items que dependían de credenciales externas: Supabase Storage, Gmail SMTP, Alchemy y la billetera emisora, el portal y el APK. |
+| Sprint 1 Retrospective Summary | **Funcionó bien:** GitFlow con Conventional Commits, la integración por eventos de dominio y las suites de pruebas de cada producto. **Por mejorar:** probar en la infraestructura real desde el inicio (el arranque en frío y el pooler de Supabase solo fallaron en producción), pedir las credenciales externas al comenzar el sprint y repartir los commits entre los integrantes. |
+| **Sprint Goal & User Stories** | |
+| Sprint 2 Goal | **Our focus is on** incorporar Chambita IA y cerrar el ciclo del certificado en la red. **We believe it delivers** a los emprendedores un borrador de proyecto escrito por IA y un puntaje de ajuste explicado para elegir entre propuestas sin abrumarse, y a los estudiantes un coach que mejora sus propuestas y les explica cómo mejorar cuando no son elegidos. **This will be confirmed when** en producción un cliente publica un proyecto desde un borrador de la IA, ve el puntaje y el resumen de cada propuesta, un estudiante recibe sugerencias antes de enviar y recomendaciones al ser descartado, y el certificado de un proyecto calificado se verifica en el portal leyendo Ethereum Sepolia. |
+| Sprint 2 Velocity | 37 Story Points |
+| Sum of Story Points | 37 Story Points (ítems 35 a 43 del Product Backlog: US20, TS31, US39, TS28, US40, TS29, US41, TS30 y US42), más los work-items pendientes del Sprint 1 |
+
 #### 7.2.2.2. Sprint Backlog 2
+
+El Sprint 2 incorpora el asistente de IA (EP12) y termina las tareas del Sprint 1 que dependían de credenciales externas. Como proveedor del modelo de lenguaje se usó Gemini de Google AI Studio por su capa gratuita: el LLM Gateway definido en el Capítulo V permitió cambiar de proveedor sin tocar el dominio (sección 5.9.4).
+
+El Sprint Backlog suma 22 work-items y 68 horas estimadas, todos en estado Done. Las historias de los ítems 44 a 61 del Product Backlog (mensajes, avances, avisos y complementos) quedan para una siguiente iteración; varias ya tienen soporte parcial en la API desde el Sprint 1 (portafolio, ingresos, mis certificados, documentación OpenAPI e internacionalización).
+
+`<Captura del board de Trello del Sprint 2>`
+
+**URL pública del board:** `<URL del board de Trello>`
+
+| User Story Id | User Story Title | Work-Item Id | Work-Item Title | Description | Estimation (Hours) | Assigned To | Status (To-do / In-Process / To-Review / Done) |
+|---------------|------------------|--------------|-----------------|-------------|--------------------|-------------|-----------------------------------------------|
+| US02 | Información para estudiantes | TK-04 | Enlace de descarga del APK | Release de GitHub con `chambita.apk` y enlace `releases/latest/download` en la landing (hotfix 1.0.2). | 1 | Mio Mejia, Andy Alejandro | Done |
+| US25 | Entregar el trabajo | TK-26 | Clave de servicio de Supabase Storage | SUPABASE_SERVICE_KEY en Vercel; subida verificada en producción con `POST /api/v1/files`. | 1 | Gonza Morales, Anderson | Done |
+| TS10 | Contrato inteligente de certificados | TK-33 | Despliegue en Sepolia | ChambitaCertificate en `0x238D97EC1500F2756b330628C015b1Ae3fa6f478` con Alchemy y la billetera emisora. | 2 | Guerrero Tomas, Nelson | Done |
+| TS11 | Emisión de certificados desde el backend | TK-36 | Variables de blockchain en producción | ALCHEMY_SEPOLIA_URL, ISSUER_PRIVATE_KEY y CERTIFICATE_CONTRACT_ADDRESS en Vercel. | 1 | Guerrero Tomas, Nelson | Done |
+| TS11 | Emisión de certificados desde el backend | TK-53 | Estimación del gas de emisión | Hotfix 1.0.4: `eth_estimateGas` con 30 % de margen (la emisión usa ≈ 591 000 de gas en Sepolia). | 2 | Guerrero Tomas, Nelson | Done |
+| US36 | Verificar un certificado | TK-39 | Despliegue del portal | Proyecto de Vercel y dirección del contrato en `config.js` (release 1.0.0). | 1 | Guerrero Tomas, Nelson | Done |
+| US09 | Registro de estudiante con correo institucional | TK-42 | Correo SMTP en producción | Cuenta `chambita.ia.app@gmail.com` con contraseña de aplicación en Vercel. | 1 | Tasayco Almonacid, Rafael Augusto | Done |
+| TS14 | Documentación OpenAPI | TK-54 | URL HTTPS en Swagger | Hotfix 1.0.3: `forward-headers-strategy=framework` y escenario TS14. | 1 | Tasayco Almonacid, Rafael Augusto | Done |
+| TS31 | Integración con el modelo de lenguaje | TK-55 | Puerto y LLM Gateway de Gemini | `LanguageModelService` y `GeminiLanguageModelService`: salida JSON con esquema, 20 s, un reintento y clave en variable cifrada. | 6 | Guerrero Tomas, Nelson | Done |
+| TS31 | Integración con el modelo de lenguaje | TK-56 | Prompts versionados y enmascarado | Plantillas `prompts/*/v1` con su esquema y `PersonalDataMasker` para correos, teléfonos y enlaces. | 3 | Guerrero Tomas, Nelson | Done |
+| TS31 | Integración con el modelo de lenguaje | TK-57 | Modelo de dominio y migración V8 | Agregados ProposalInsight, ProposalFeedback, AssistantUsage y AiInteraction; FitScore; esquema `assistance`. | 5 | Gonza Morales, Anderson | Done |
+| US39 | Redactar un proyecto con el asistente | TK-58 | Bloque del asistente en D03 | Descripción libre, borrador que llena el formulario, preguntas de seguimiento y marca «Sugerido por IA». | 5 | Gutierrez Tume, Stanley Jeremy | Done |
+| TS28 | API de borradores de proyecto | TK-59 | Endpoint de borradores | `POST /api/v1/assistant/project-drafts` con cuota diaria y degradación elegante. | 3 | Guerrero Tomas, Nelson | Done |
+| US40 | Ver el análisis de cada propuesta | TK-60 | Puntaje y resumen en D04 | Orden por ajuste o llegada, desglose del puntaje, resumen, puntos fuertes y puntos a revisar. | 5 | Gutierrez Tume, Stanley Jeremy | Done |
+| TS29 | Análisis de propuestas por eventos | TK-61 | Análisis al recibir ProposalSubmitted | Manejador asíncrono fuera de transacción; estado PARTIAL sin respuesta del modelo y reintento en la tarea diaria. | 6 | Gonza Morales, Anderson | Done |
+| TS29 | Análisis de propuestas por eventos | TK-62 | Endpoint de análisis | `GET /api/v1/assistant/projects/{projectId}/proposal-insights?sort=fit`, solo para el dueño del proyecto. | 3 | Gonza Morales, Anderson | Done |
+| US20 | Revisar y ordenar propuestas | TK-63 | Descartar propuestas en D04 | Botón «Descartar» con confirmación sobre el endpoint de rechazo existente. | 2 | Gutierrez Tume, Stanley Jeremy | Done |
+| US41 | Revisar mi propuesta antes de enviarla | TK-64 | Coach de propuestas en M07 | «Revisar con el coach de IA»: precio frente al presupuesto, entregables y sugerencias, sin enviar la propuesta. | 5 | Tasayco Almonacid, Rafael Augusto | Done |
+| TS30 | API del coach de propuestas | TK-65 | Endpoints del coach | `POST /api/v1/assistant/proposal-reviews` y `GET /api/v1/assistant/proposals/{proposalId}/feedback`. | 4 | Tasayco Almonacid, Rafael Augusto | Done |
+| US42 | Recibir recomendaciones al no ser elegido | TK-66 | Recomendaciones en M13 | Manejador de ProposalDeclined y hoja de recomendaciones en Mis trabajos. | 4 | Tasayco Almonacid, Rafael Augusto | Done |
+| TS28–TS31 | Chambita IA | TK-67 | Pruebas del asistente | 8 escenarios Cucumber con modelo simulado, pruebas unitarias de FitScore, cuota y enmascarado, 2 specs web y 4 pruebas de widgets. | 5 | Mio Mejia, Andy Alejandro | Done |
+| TS28–TS31 | Chambita IA | TK-68 | Clave de Gemini y prueba en producción | GEMINI_API_KEY y GEMINI_MODEL en Vercel; hotfix 1.1.1 al retirarse gemini-2.5-flash para claves nuevas. | 2 | Mio Mejia, Andy Alejandro | Done |
+
 #### 7.2.2.3. Development Evidence for Sprint Review
+
+Durante el Sprint 2 se agregó el bounded context **Assistance** a la API y se publicaron nuevas versiones de los seis productos. Los repositorios registran 22 commits sin contar las fusiones; la tabla siguiente presenta los 19 commits de implementación, configuración y despliegue (los 3 commits de pruebas se presentan en la sección 7.2.2.4).
+
+| Producto | Alcance implementado | Versión |
+|----------|----------------------|---------|
+| Web Services | Bounded context Assistance: FitScore con reglas, análisis de propuestas por eventos, borradores de proyecto, coach y recomendaciones, cuota diaria, registro de interacciones sin texto y LLM Gateway hacia Gemini (TS28–TS31). Correcciones de Swagger (HTTPS) y del gas de emisión de certificados. | `v1.1.1` |
+| Web Application | D03 con el asistente de IA y D04 con orden por ajuste, resumen de la IA y descarte de propuestas (US39, US40, US20). | `v1.1.0` |
+| Mobile Application | Coach de propuestas en M07 y recomendaciones en M13 (US41, US42); APK publicado en GitHub Releases. | `v1.1.0` |
+| Verification Portal | Dirección del contrato desplegado en Sepolia y despliegue en Vercel (US36). | `v1.0.0` |
+| Smart Contract | Despliegue de `ChambitaCertificate` en Ethereum Sepolia (TS10). | `0x238D97EC1500F2756b330628C015b1Ae3fa6f478` |
+| Landing Page | Enlace de descarga del APK desde GitHub Releases (US02). | `v1.0.2` |
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|------------|--------|-----------|----------------|---------------------|----------------------|
+| [Chambita-Landing-Page](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Landing-Page) | `hotfix/1.0.2` | [`a28aacd`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Landing-Page/commit/a28aacd) | feat(download): link the android apk from github releases | The download button points to the latest release of the mobile application (chambita.apk) instead of showing the coming-soon text. | 2026-12-03 |
+| [Chambita-Web-Services](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services) | `hotfix/1.0.3` | [`7a1cdfc`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services/commit/7a1cdfc) | fix(docs): publish the https server url behind the vercel proxy | Swagger UI showed http:// as the server URL, so "Try it out" was blocked as mixed content. The API now honours X-Forwarded-Proto/Host (forward-headers-strategy=framework); a TS14 scenario checks the documented URL through the proxy. | 2026-12-03 |
+| [Chambita-Web-Services](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services) | `hotfix/1.0.4` | [`5c8005b`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services/commit/5c8005b) | fix(certification): estimate the gas of each certificate transaction | Issuing a certificate on Sepolia now takes about 597,000 gas, above the fixed limit of 350,000, so every issuance would revert. The Blockchain Gateway asks eth_estimateGas and adds a 30% margin; a call that would revert fails before it is sent and goes back to the retry flow. | 2026-12-03 |
+| [Chambita-Web-Services](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services) | `feature/ts31-language-model-gateway` | [`b800e3f`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services/commit/b800e3f) | feat(projects): expose project and proposal snapshots to assistance | ProjectsContextFacade now returns the project, the proposals of a project and their status and submission date, which Assistance needs to calculate the fit score (TS29). | 2026-12-03 |
+| [Chambita-Web-Services](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services) | `feature/ts31-language-model-gateway` | [`04bca3c`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services/commit/04bca3c) | feat(assistance): add the domain model of chambita ia | Aggregates ProposalInsight, ProposalFeedback, AssistantUsage and AiInteraction; rule-based FitScore (skills 35, certified experience 20, rating 20 with a neutral value for new students, price 15, deadline 10); events ProposalInsightGenerated and ProposalFeedbackGenerated; Flyway V8 with the assistance schema (section 5.9). | 2026-12-03 |
+| [Chambita-Web-Services](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services) | `feature/ts31-language-model-gateway` | [`2858c2f`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services/commit/2858c2f) | feat(assistance): add the gemini language model gateway | LanguageModelService is the port and GeminiLanguageModelService the LLM Gateway (ACL) over the Gemini API of Google AI Studio: structured JSON output validated against the schema of each function, 20 s timeout, one retry on invalid output and the key in GEMINI_API_KEY. Versioned prompts in resources/prompts and a masker for emails, phones and links (TS31). | 2026-12-03 |
+| [Chambita-Web-Services](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services) | `feature/ts28-ts30-assistant-api` | [`41fb81d`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services/commit/41fb81d) | feat(assistance): analyze proposals, coach students and draft projects | AssistantCommandServiceImpl checks the daily quota, sends no personal data, calls the model outside of database transactions and stores the results; ProposalSubmitted starts the analysis and ProposalDeclined the recommendations, both asynchronous. Without an answer of the model the insight stays PARTIAL with its fit score, and the daily job completes it later (TS28, TS29, TS30, QA10). | 2026-12-03 |
+| [Chambita-Web-Services](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services) | `feature/ts28-ts30-assistant-api` | [`a2d3e21`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services/commit/a2d3e21) | feat(assistance): expose the endpoints of chambita ia | POST /api/v1/assistant/project-drafts (clients), POST /api/v1/assistant/proposal-reviews (students), GET /api/v1/assistant/projects/{projectId}/proposal-insights?sort=fit (project owner) and GET /api/v1/assistant/proposals/{proposalId}/feedback (proposal author). Generated texts are marked aiGenerated (US39, US40, US41, US42, US20). | 2026-12-03 |
+| [Chambita-Web-Services](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services) | `release/1.1.0` | [`c5bf7b9`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services/commit/c5bf7b9) | chore(release): bump version to 1.1.0 | Release with the Assistance bounded context (Chambita IA). | 2026-12-03 |
+| [Chambita-Web-Services](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services) | `hotfix/1.1.1` | [`1486cff`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services/commit/1486cff) | fix(assistance): use gemini 3.5 flash lite and require the budget of the draft | gemini-2.5-flash is no longer available to new Google AI Studio keys, so the default model is gemini-3.5-flash-lite (GEMINI_MODEL can change it). The draft schema now requires the budget range and the delivery days, which the model omitted when they were optional. | 2026-12-03 |
+| [Chambita-Web-App](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-App) | `feature/us39-us40-ai-assistant` | [`ed86d59`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-App/commit/ed86d59) | feat(assistance): add the client of chambita ia | AssistantService calls the project drafts and the proposal insights of the Assistance bounded context; the models mark the texts generated by AI. | 2026-12-03 |
+| [Chambita-Web-App](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-App) | `feature/us39-us40-ai-assistant` | [`747b5b5`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-App/commit/747b5b5) | feat(projects): draft the project with the ai assistant | D03 adds the assistant block: the client describes the need, the AI fills the form (title, category, description, deliverables, skills, budget and deadline) and the project is published as assisted only after the client reviews it. Follow-up questions and errors are shown without blocking the form (US39). | 2026-12-03 |
+| [Chambita-Web-App](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-App) | `feature/us39-us40-ai-assistant` | [`df4ec8a`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-App/commit/df4ec8a) | feat(projects): order proposals by fit and explain them with ai | D04 orders by fit score or arrival, shows the breakdown, the AI summary, strengths and points to check, and lets the client discard a proposal. Without the assistant the list works as before (US40, US20). | 2026-12-03 |
+| [Chambita-Web-App](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-App) | `release/1.1.0` | [`a069a20`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-App/commit/a069a20) | chore(release): bump version to 1.1.0 | Release with Chambita IA in the web application. | 2026-12-03 |
+| [Chambita-Mobile-App](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Mobile-App) | `feature/us41-us42-proposal-coach` | [`4c521c3`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Mobile-App/commit/4c521c3) | feat(assistance): add the client of chambita ia | AssistantService calls the proposal reviews and the feedback of the Assistance bounded context; AiBox follows the AI convention of the style guide (orange box, IA badge, Suggested by AI). | 2026-12-03 |
+| [Chambita-Mobile-App](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Mobile-App) | `feature/us41-us42-proposal-coach` | [`be27c89`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Mobile-App/commit/be27c89) | feat(projects): review the proposal with the ai coach | M07 adds Review with the AI coach: price compared with the budget, coverage of the deliverables and concrete suggestions, without sending the proposal. If the assistant is unavailable the student can still send it (US41). | 2026-12-03 |
+| [Chambita-Mobile-App](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Mobile-App) | `feature/us41-us42-proposal-coach` | [`7c9773c`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Mobile-App/commit/7c9773c) | feat(engagements): show recommendations when a proposal is not chosen | Declined or closed proposals open M13 with the recommendations of the coach, or a notice while they are not ready (US42). | 2026-12-03 |
+| [Chambita-Mobile-App](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Mobile-App) | `release/1.1.0` | [`ac740e1`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Mobile-App/commit/ac740e1) | chore(release): bump version to 1.1.0 | Release with the AI proposal coach. | 2026-12-03 |
+| [Chambita-Verification-Portal](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Verification-Portal) | `release/1.0.0` | [`3673eda`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Verification-Portal/commit/3673eda) | chore(release): point the portal to the sepolia contract | Sets the address of ChambitaCertificate deployed on Ethereum Sepolia (tx 0x3275bb31...b590). | 2026-12-03 |
+
 #### 7.2.2.4. Testing Suite Evidence for Sprint Review
+
+Todas las suites se ejecutaron en verde antes de cada fusión y de cada release:
+
+| Repositorio | Tipo de prueba | Herramienta | Pruebas (Sprint 1 → Sprint 2) | Nuevas en el Sprint 2 |
+|-------------|----------------|-------------|-------------------------------|------------------------|
+| Web Services | Unitarias del dominio | JUnit 5 | 29 → 37 | `FitScoreTest` (5), `AssistantUsageTest` (1) y `PersonalDataMaskerTest` (2) |
+| Web Services | Aceptación BDD contra la API real y PostgreSQL | Cucumber-JVM + Spring Boot Test | 33 → 42 escenarios | `ts28-ts31-assistant.feature` (8) y `ts14-api-documentation.feature` (1) |
+| Web Services | Arranque del contexto | Spring Boot Test | 1 | — |
+| Web Application | Componentes y servicios | Jasmine + Karma | 36 → 38 | Orden por ajuste con resumen de la IA y lista sin asistente disponible |
+| Mobile Application | Unitarias y de widgets | flutter_test | 27 → 31 | `test/assistance/coach_test.dart` (4) |
+| Smart Contract | Unitarias del contrato | Hardhat + Chai | 11 | — |
+| Verification Portal | Lógica de verificación | Node.js test runner | 9 | — |
+| Landing Page | Traducciones, SEO, secciones y términos | Node.js test runner | 8 | — |
+
+Los escenarios de Chambita IA reemplazan el modelo de lenguaje por un doble de prueba (`@MockitoBean LanguageModelService`) que responde según el esquema que pide cada funcionalidad, para que las pruebas no dependan de la red. Dos escenarios simulan que el modelo no responde y comprueban la degradación elegante (QA10): el análisis queda en estado PARTIAL con su puntaje de ajuste y el borrador responde que el asistente no está disponible.
+
+```gherkin
+@TS28 @TS29 @TS30 @TS31
+Feature: TS28–TS31 · Chambita IA
+  As a Developer, I want the assistant to suggest project drafts, analyze proposals and coach students
+  through a replaceable language model gateway, without deciding for the user.
+
+  Scenario: Project draft from a free description (TS28, US39)
+    Given a client "Rosa" is registered and signed in
+    When "Rosa" sends a POST request to "/api/v1/assistant/project-drafts" with:
+      """
+      {"description":"Tengo una tienda de ropa en Gamarra y quiero un catálogo para enviar por WhatsApp a mis clientes. Mi correo es rosa@gmail.com"}
+      """
+    Then the response status is 200
+    And the response field "$.sufficient" is "true"
+    And the response field "$.category" is "GRAPHIC_DESIGN"
+    And the response field "$.aiGenerated" is "true"
+    And the response list "$.deliverables" has 2 items
+
+  Scenario: Only clients can ask for a project draft
+    Given a verified student "Valeria" with the category "GRAPHIC_DESIGN"
+    When "Valeria" sends a POST request to "/api/v1/assistant/project-drafts" with:
+      """
+      {"description":"Necesito un logo para mi emprendimiento de postres"}
+      """
+    Then the response status is 403
+
+  Scenario: Analysis of each proposal with a rule-based fit score (TS29, US40)
+    Given a client "Rosa" is registered and signed in
+    And a verified student "Valeria" with the category "GRAPHIC_DESIGN"
+    And "Rosa" published a project "Logo para mi tienda" with budget 300
+    And "Valeria" sent a proposal for 250 in 5 days
+    Then the proposal insights of the project are "COMPLETED"
+    And the response field "$[0].fitScore" is "72"
+    And the response field "$[0].breakdown.skills" is "35"
+    And the response field "$[0].summary" is "Propone tres bocetos dentro del presupuesto."
+
+  Scenario: The client still sees the fit score when the model does not answer (QA10)
+    Given the language model does not answer
+    And a client "Rosa" is registered and signed in
+    And a verified student "Valeria" with the category "GRAPHIC_DESIGN"
+    And "Rosa" published a project "Logo para mi tienda" with budget 300
+    And "Valeria" sent a proposal for 250 in 5 days
+    Then the proposal insights of the project are "PARTIAL"
+    And the response field "$[0].fitScore" is "72"
+    And the response field "$[0].aiGenerated" is "false"
+
+  Scenario: Only the owner of the project sees the analyses
+    Given a client "Rosa" is registered and signed in
+    And a client "Pedro" is registered and signed in
+    And a verified student "Valeria" with the category "GRAPHIC_DESIGN"
+    And "Rosa" published a project "Logo para mi tienda" with budget 300
+    When "Pedro" sends a GET request to "/api/v1/assistant/projects/{projectId}/proposal-insights?sort=fit"
+    Then the response status is 403
+
+  Scenario: Coach reviews a proposal before it is sent (TS30, US41)
+    Given a client "Rosa" is registered and signed in
+    And a verified student "Valeria" with the category "GRAPHIC_DESIGN"
+    And "Rosa" published a project "Logo para mi tienda" with budget 300
+    When "Valeria" sends a POST request to "/api/v1/assistant/proposal-reviews" with:
+      """
+      {"projectId":"{projectId}","price":400,"deliveryDays":5,"message":"Hola, puedo hacerlo"}
+      """
+    Then the response status is 200
+    And the response field "$.priceAssessment" is "ABOVE_RANGE"
+    And the response field "$.coversDeliverables" is "false"
+    And the response list "$.suggestions" has 1 items
+
+  Scenario: Recommendations when the proposal is not chosen (US42)
+    Given a client "Rosa" is registered and signed in
+    And a verified student "Valeria" with the category "GRAPHIC_DESIGN"
+    And "Rosa" published a project "Logo para mi tienda" with budget 300
+    And "Valeria" sent a proposal for 250 in 5 days
+    When "Rosa" sends a POST request to "/api/v1/projects/{projectId}/proposals/{proposalId}/decline"
+    Then the feedback of the proposal is available for "Valeria"
+    And the response list "$.recommendations" has 1 items
+
+  Scenario: The assistant is unavailable without breaking the main flow
+    Given the language model does not answer
+    And a client "Rosa" is registered and signed in
+    When "Rosa" sends a POST request to "/api/v1/assistant/project-drafts" with:
+      """
+      {"description":"Quiero una página web para mi restaurante con la carta y reservas"}
+      """
+    Then the response status is 422
+```
+
+**Repositorios:** commits de pruebas del Sprint 2.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|------------|--------|-----------|----------------|---------------------|----------------------|
+| [Chambita-Web-Services](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services) | `feature/ts28-ts30-assistant-api` | [`54ede1a`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services/commit/54ede1a) | test(assistance): cover fit score, quota, masking and the assistant api | Unit tests of FitScore, PriceAssessment, AssistantUsage and PersonalDataMasker; eight Cucumber scenarios with a simulated model, including the PARTIAL insight and the unavailable assistant. | 2026-12-03 |
+| [Chambita-Web-App](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-App) | `feature/us39-us40-ai-assistant` | [`8bfce49`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-App/commit/8bfce49) | test(projects): cover the fit order and the assistant unavailable | Two specs for D04: proposals sorted by fit with the AI summary, and the list without insights when the assistant fails. | 2026-12-03 |
+| [Chambita-Mobile-App](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Mobile-App) | `feature/us41-us42-proposal-coach` | [`23ebaec`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Mobile-App/commit/23ebaec) | test(assistance): cover the coach and the recommendations | Four widget tests: suggestions without sending, assistant unavailable, recommendations shown and not ready yet. | 2026-12-03 |
+
 #### 7.2.2.5. Execution Evidence for Sprint Review
+
+En el Sprint 2 se probaron en producción las cuatro funcionalidades de Chambita IA con el modelo `gemini-3.5-flash-lite` y el ciclo completo del certificado en Ethereum Sepolia. Las capturas se tomaron de los productos desplegados con las cuentas de demostración.
+
+**Web Application** · https://chambita-web-app.vercel.app
+
+| Pantalla | Captura |
+|----------|---------|
+| D03 · Publicar proyecto con el asistente de IA (US39) | ![D03 con el asistente de IA](img/cap%207/web-d03-asistente-ia.png) |
+| D04 · Propuestas ordenadas por ajuste con el resumen de la IA (US40, US20) | ![D04 con el análisis de la IA](img/cap%207/web-d04-analisis-ia.png) |
+
+**Verification Portal** · https://chambita-verification-portal.vercel.app
+
+| Vista | Captura |
+|-------|---------|
+| Certificado auténtico leído de Ethereum Sepolia (token #1) | ![Certificado verificado](img/cap%207/portal-certificado-verificado-prod.png) |
+
+**Mobile Application** · APK `v1.1.0`
+
+| Pantalla | Captura |
+|----------|---------|
+| M07 · Coach de propuestas (US41) | `<Captura de M07 desde el APK 1.1.0>` |
+| M13 · Recomendaciones al no ser elegido (US42) | `<Captura de M13 desde el APK 1.1.0>` |
+
+**Respuestas reales de la API en producción.** Borrador generado a partir de «Tengo una juguería en el mercado de Surquillo y quiero un logo y una carta con los precios para mostrar a mis clientes y compartir por WhatsApp» (US39):
+
+```json
+{
+  "sufficient": true,
+  "title": "Diseño de logo y carta digital para juguería",
+  "description": "Una juguería ubicada en el mercado de Surquillo necesita renovar su imagen con un logotipo atractivo y una carta de precios clara. El objetivo es mostrar los productos de manera profesional a los clientes en el local y facilitar compartir la carta por WhatsApp. Se espera recibir los diseños listos para imprimir y usar en formato digital.",
+  "category": "GRAPHIC_DESIGN",
+  "deliverables": [
+    "Logotipo en formatos editable y de imagen",
+    "Carta de precios en formato digital para WhatsApp",
+    "Diseño de carta adaptado para impresión"
+  ],
+  "skills": [
+    "Adobe Illustrator",
+    "Photoshop",
+    "Diseño de identidad visual",
+    "Diagramación"
+  ],
+  "budgetMin": 80.0,
+  "budgetMax": 200.0,
+  "suggestedDeliveryDays": 5,
+  "followUpQuestions": [
+    "¿Tienes alguna preferencia de colores o estilo para el logo?",
+    "¿Cuántos productos aproximadamente tendrá la carta?"
+  ],
+  "aiGenerated": true
+}
+```
+
+Coach de una propuesta de S/ 260.0 con el mensaje «Hola, puedo hacer tu logo.» (US41):
+
+```json
+{
+  "suggestions": [
+    "Te sugiero ajustar o justificar tu precio ya que supera el presupuesto del cliente.",
+    "Añade detalles sobre cómo cumplirás con el diseño de la carta digital y el logotipo.",
+    "Menciona los formatos de entrega que ofreces para dar más confianza."
+  ],
+  "priceAssessment": "ABOVE_RANGE",
+  "coversDeliverables": false,
+  "aiGenerated": true
+}
+```
+
+Análisis de la propuesta enviada después de aplicar las sugerencias (US40). El puntaje se calcula con reglas; la IA solo redacta el resumen y las razones:
+
+```json
+{
+  "proposalId": "8a4089a0-f7aa-4429-8525-d39791c672db",
+  "studentId": "f3dca888-8739-4320-bce2-f3c43a7d9aba",
+  "fitScore": 78,
+  "breakdown": {
+    "skills": 26,
+    "experience": 7,
+    "rating": 20,
+    "price": 15,
+    "deadline": 10
+  },
+  "summary": "Propuesta para diseñar el logo y la carta en 3 días por un precio menor al presupuesto, utilizando Illustrator y Canva.",
+  "strengths": [
+    "Precio dentro del presupuesto",
+    "Plazo de entrega rápido de 3 días",
+    "Incluye los formatos solicitados para imprimir y WhatsApp"
+  ],
+  "concerns": [
+    "El mensaje no menciona la diagramación avanzada",
+    "Estudiante con poca experiencia previa"
+  ],
+  "status": "COMPLETED",
+  "aiGenerated": true
+}
+```
+
+Recomendaciones para una propuesta descartada (US42):
+
+```json
+{
+  "proposalId": "ea1828ad-d375-4bb1-aba2-b76863b81778",
+  "projectTitle": "Video corto para TikTok de mi pastelería (demo)",
+  "recommendations": [
+    "Amplía los detalles en tu mensaje explicando cómo usarás CapCut para la edición.",
+    "Menciona tu experiencia previa creando videos verticales para redes sociales.",
+    "Detalla el proceso de entrega para asegurar que cumples con los requerimientos del cliente."
+  ],
+  "createdAt": "2026-12-03T21:46:05.263641Z",
+  "aiGenerated": true
+}
+```
+
+**Certificado en la red.** Al calificar al estudiante se emitió el certificado #1 en la transacción [`0x4b068dc8…e90d`](https://sepolia.etherscan.io/tx/0x4b068dc89b8274ca949734cdba99e85c757ee40f40700c0dca3d53e62be8e90d) del contrato [`0x238D97EC1500F2756b330628C015b1Ae3fa6f478`](https://sepolia.etherscan.io/address/0x238D97EC1500F2756b330628C015b1Ae3fa6f478), con 591 114 de gas.
+
+**Video de visualización y navegación:** `<URL del video en Microsoft Stream>`
+
 #### 7.2.2.6. Services Documentation Evidence for Sprint Review
+
+La RESTful API documenta ahora 40 endpoints con OpenAPI 3.1; Swagger UI publica la URL del servidor con `https://` desde la versión 1.0.3. Los endpoints nuevos de Chambita IA están en la etiqueta **Assistant**:
+
+![Endpoints de Chambita IA en Swagger UI](img/cap%207/swagger-assistant.png)
+
+| Endpoint | Acción | Rol | Parámetros / cuerpo | Respuesta |
+|----------|--------|-----|---------------------|-----------|
+| `POST /api/v1/assistant/project-drafts` | Convierte una descripción libre en un borrador de proyecto; no publica nada. | Cliente | `description` (15–2000 caracteres) | `200` `ProjectDraftResource` con `aiGenerated=true`; `422 assistant.unavailable` o `assistant.quota-exceeded` |
+| `POST /api/v1/assistant/proposal-reviews` | Revisa una propuesta antes de enviarla; no la envía. | Estudiante | `projectId`, `price`, `deliveryDays`, `message` | `200` `ProposalReviewResource` (`suggestions`, `priceAssessment`, `coversDeliverables`) |
+| `GET /api/v1/assistant/projects/{projectId}/proposal-insights` | Lista el puntaje de ajuste, su desglose, el resumen y las razones de cada propuesta. | Cliente dueño del proyecto | `sort=fit` o `sort=arrival` | `200` lista de `ProposalInsightResource` con estado `PENDING`, `COMPLETED` o `PARTIAL`; `403` si no es el dueño |
+| `GET /api/v1/assistant/proposals/{proposalId}/feedback` | Devuelve las recomendaciones de una propuesta no elegida. | Estudiante autor | — | `200` `ProposalFeedbackResource`; `404` mientras no existan |
+
+Ejemplos de llamadas en producción:
+
+```http
+POST /api/v1/assistant/project-drafts
+Authorization: Bearer <token del cliente>
+Accept-Language: es
+
+{"description":"Tengo una juguería en el mercado de Surquillo y quiero un logo y una carta con los precios para mostrar a mis clientes y compartir por WhatsApp."}
+
+HTTP/1.1 200
+{"sufficient":true,"title":"Diseño de logo y carta digital para juguería","category":"GRAPHIC_DESIGN", …, "aiGenerated":true}
+```
+
+```http
+GET /api/v1/assistant/projects/ae5982b5-8956-4f39-b579-bf22600bf2b4/proposal-insights?sort=fit
+Authorization: Bearer <token del cliente>
+
+HTTP/1.1 200
+[{"fitScore":78,"breakdown":{"skills": 26, "experience": 7, "rating": 20, "price": 15, "deadline": 10},"status":"COMPLETED", …}]
+```
+
+**Repositorio:** https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services. Commits relacionados con la documentación de los servicios:
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|------------|--------|-----------|----------------|---------------------|----------------------|
+| [Chambita-Web-Services](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services) | `hotfix/1.0.3` | [`7a1cdfc`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services/commit/7a1cdfc) | fix(docs): publish the https server url behind the vercel proxy | Swagger UI showed http:// as the server URL, so "Try it out" was blocked as mixed content. The API now honours X-Forwarded-Proto/Host (forward-headers-strategy=framework); a TS14 scenario checks the documented URL through the proxy. | 2026-12-03 |
+| [Chambita-Web-Services](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services) | `feature/ts31-language-model-gateway` | [`2858c2f`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services/commit/2858c2f) | feat(assistance): add the gemini language model gateway | LanguageModelService is the port and GeminiLanguageModelService the LLM Gateway (ACL) over the Gemini API of Google AI Studio: structured JSON output validated against the schema of each function, 20 s timeout, one retry on invalid output and the key in GEMINI_API_KEY. Versioned prompts in resources/prompts and a masker for emails, phones and links (TS31). | 2026-12-03 |
+| [Chambita-Web-Services](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services) | `feature/ts28-ts30-assistant-api` | [`a2d3e21`](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Web-Services/commit/a2d3e21) | feat(assistance): expose the endpoints of chambita ia | POST /api/v1/assistant/project-drafts (clients), POST /api/v1/assistant/proposal-reviews (students), GET /api/v1/assistant/projects/{projectId}/proposal-insights?sort=fit (project owner) and GET /api/v1/assistant/proposals/{proposalId}/feedback (proposal author). Generated texts are marked aiGenerated (US39, US40, US41, US42, US20). | 2026-12-03 |
+
 #### 7.2.2.7. Software Deployment Evidence for Sprint Review
+
+**Cuentas y recursos en la nube**
+
+| Servicio | Cuenta / recurso | Configuración | Estado al cierre del Sprint 2 |
+|----------|------------------|---------------|-------------------------------|
+| Vercel | Proyecto `chambita-landing-page` | Sitio estático; producción desde `main`. | Desplegado (`v1.0.2`) |
+| Vercel | Proyecto `chambita-web-app` | Preset Angular, reescrituras SPA. | Desplegado (`v1.1.0`) |
+| Vercel | Proyecto `chambita-web-services` | Contenedor desde `Dockerfile` en `gru1`, Vercel Cron diario y las variables de la sección 7.1.4. | Desplegado (`v1.1.1`) |
+| Vercel | Proyecto `chambita-verification-portal` | Sitio estático conectado a GitHub; producción desde `main`. | Desplegado (`v1.0.0`) |
+| Supabase | Proyecto `Chambita` (`sa-east-1`) | PostgreSQL con el nuevo esquema `assistance` (Flyway V8) y bucket `chambita-files` con subida habilitada. | Activo |
+| Alchemy / Ethereum Sepolia | App `Chambita` y billetera emisora `0xdC6B8d90D119E785a13F5beE76dABE6771BD44e5` | Nodo RPC de la API; contrato `0x238D97EC1500F2756b330628C015b1Ae3fa6f478` (bloque 12265003). | Activo |
+| Google AI Studio | Clave de la API de Gemini | Modelo `gemini-3.5-flash-lite`, capa gratuita. | Activo |
+| Gmail | `chambita.ia.app@gmail.com` | SMTP con contraseña de aplicación para los códigos de verificación. | Activo |
+| GitHub Releases | Repositorio de la aplicación móvil | `chambita.apk` en las releases `v1.0.0` y `v1.1.0`. | Publicado |
+
+**Despliegues de producción del Sprint 2** (datos de Vercel):
+
+| Proyecto | Deployment | Commit desplegado | Estado | URL de producción |
+|----------|------------|-------------------|--------|-------------------|
+| chambita-web-services | `dpl_CCfP5x4AzXfJazr7sX4SWAtw9Qa2` | `e24d811` hotfix: 1.0.3 https documentation | READY | https://chambita-web-services.vercel.app |
+| chambita-web-services | `dpl_DeSzeRfVMaADi3hypTy7GXXTNtvc` | `504351f` hotfix: 1.0.4 certificate gas estimation | READY | https://chambita-web-services.vercel.app |
+| chambita-verification-portal | `dpl_GxYHyZtsao9uAh2s2K5WSh6v17rv` | `3dbbdc2` release: 1.0.0 verification portal | READY | https://chambita-verification-portal.vercel.app |
+| chambita-landing-page | `dpl_6FgaxM86izC7cM7HMiCJzWaxqJYM` | `ae68aad` hotfix: 1.0.2 apk download link | READY | https://chambita-landing-page.vercel.app |
+| chambita-web-services | `dpl_95Mj97Uvd4E12qccz3ei6aCkUgPT` | `3bfe28e` release: 1.1.0 chambita ia | READY | https://chambita-web-services.vercel.app |
+| chambita-web-app | `dpl_DAva4qUZ4Guk7cBYKf19vjiKM7aQ` | `5370020` release: 1.1.0 chambita ia | READY | https://chambita-web-app.vercel.app |
+| chambita-web-services | `dpl_HCGY5SCisB4AfhoThscseLAHB6Cc` | `1951806` hotfix: 1.1.1 gemini model | READY | https://chambita-web-services.vercel.app |
+
+La aplicación móvil se distribuye como APK en [GitHub Releases](https://github.com/1ASI0728-2620-9075-Chambita/1ASI0728-2620-9075-Chambita-Mobile-App/releases); la landing page enlaza `releases/latest/download/chambita.apk`, que siempre descarga la última versión.
+
+**Incidencias resueltas durante el Sprint 2.**
+
+| Versión | Problema observado | Causa | Solución |
+|---------|--------------------|-------|----------|
+| API `v1.0.2` | Swagger UI publicaba la URL del servidor con `http://` y «Try it out» se bloqueaba. | La API no interpretaba `X-Forwarded-Proto` del proxy de Vercel. | `hotfix/1.0.3`: `server.forward-headers-strategy=framework` y el escenario TS14 que lo comprueba. |
+| API `v1.0.3` | La emisión de certificados se habría revertido en Sepolia. | La emisión necesita ≈ 597 000 de gas en Sepolia y la API usaba un límite fijo de 350 000. | `hotfix/1.0.4`: `eth_estimateGas` con 30 % de margen, probado en un nodo local de Hardhat y luego en Sepolia (591 114 de gas). |
+| API `v1.1.0` | El asistente respondía que no estaba disponible aun con la clave cargada. | Google retiró `gemini-2.5-flash` para claves nuevas (`404 no longer available to new users`). | `hotfix/1.1.1`: modelo por defecto `gemini-3.5-flash-lite`, configurable con `GEMINI_MODEL`; el esquema del borrador exige el rango de presupuesto. |
+
+`<Capturas de los dashboards de Vercel, Supabase, Alchemy y Google AI Studio>`
+
 #### 7.2.2.8. Team Collaboration Insights during Sprint
+
+Igual que en el Sprint 1, el código del Sprint 2 se generó con asistencia de Claude Code a partir de la especificación del informe (Capítulos III a VI); el equipo definió el alcance, eligió el proveedor de IA, gestionó las credenciales de los servicios externos y validó los productos desplegados.
+
+| Repositorio | Commits del Sprint 2 (sin fusiones) | Versión publicada |
+|-------------|--------------------------------------|-------------------|
+| Landing Page | 1 | `v1.0.2` |
+| Web Services | 10 | `v1.1.1` |
+| Web Application | 5 | `v1.1.0` |
+| Mobile Application | 5 | `v1.1.0` |
+| Verification Portal | 1 | `v1.0.0` |
+| Smart Contract | 0 (despliegue en Sepolia) | — |
+
+| Evidencia | Captura |
+|-----------|---------|
+| Insights › Contributors de cada repositorio | `<Capturas de GitHub Insights>` |
+| Insights › Network (ramas GitFlow) | `<Captura del grafo de ramas>` |
+| Commits por integrante | `<Capturas del historial de commits>` |
 
 ## 7.3. Validation Interviews
 
@@ -3268,7 +3681,22 @@ El video About-the-Product presenta Chambita en unos dos minutos, con el tono ce
 # Conclusiones
 
 ## Conclusiones y recomendaciones
-Resultados respecto a Problem Statements, assumptions, Hypothesis Statements y criterios de éxito de Lean UX; recomendaciones y roadmap de siguientes pasos.
+
+**Conclusiones**
+
+1. **El problema tiene una solución desplegada de punta a punta.** Chambita conecta a emprendedores y MYPE de Lima con estudiantes universitarios verificados mediante seis productos en producción: landing page, aplicación web, aplicación móvil, RESTful API, portal de verificación y contrato inteligente. El ciclo publicar → postular → aceptar → pagar → entregar → aprobar → calificar → certificar funciona con datos reales.
+2. **La blockchain resuelve la falta de experiencia comprobable (H1, H6).** Cada proyecto calificado emite un certificado no transferible en Ethereum Sepolia, y cualquier reclutador lo verifica en el portal sin crear una cuenta ni depender de los servidores de Chambita. La red solo guarda una huella y un identificador seudónimo, en línea con la Ley N.° 29733.
+3. **La IA reduce el esfuerzo de publicar y de elegir sin quitarle la decisión al usuario (H7).** El borrador de proyecto ayuda a quien no sabe redactar un requerimiento, el puntaje de ajuste ordena las propuestas con reglas iguales para todos y la IA solo lo explica, y el coach mejora las propuestas de los estudiantes. Las dos tecnologías emergentes atienden los riesgos que dejó abiertos el To-Be Scenario Mapping (3.1).
+4. **Las decisiones de arquitectura se probaron en el cambio real.** El monolito modular con eventos de dominio permitió agregar el bounded context Assistance sin modificar los demás, y el LLM Gateway (anti-corruption layer) permitió cambiar de Claude a Gemini en una sola clase. Las suites automatizadas (177 pruebas entre los seis repositorios) y GitFlow con Conventional Commits mantuvieron el producto estable en cada release.
+5. **Las hipótesis aún deben validarse con usuarios.** Las métricas de éxito de H1–H7 requieren las entrevistas de validación (7.3) y uso real durante varias semanas; el producto ya registra los datos necesarios (por ejemplo, proyectos asistidos, puntajes de ajuste y certificados consultados).
+
+**Recomendaciones y siguientes pasos**
+
+1. **Completar el Product Backlog:** chat y avances en la contratación (US22, US23, TS07), solicitud de cambios (US26), avisos (US37, US38, TS13), edición y cancelación de proyectos (US17), reporte de problemas (US30) y recuperación de contraseña (US12).
+2. **Validar las hipótesis** con las entrevistas de 7.3 y medir H7 (porcentaje de proyectos publicados desde un borrador, tiempo hasta la aceptación y repostulación tras recibir recomendaciones).
+3. **Preparar el paso a producción comercial:** integrar una pasarela de pago real con retención (escrow), migrar el contrato a una red de bajo costo compatible con Ethereum (por ejemplo, una capa 2) y usar un dominio propio con correo transaccional.
+4. **Operación de la IA:** evaluar periódicamente la calidad de las respuestas con un conjunto de casos de prueba, versionar los prompts y monitorear el consumo frente a la capa gratuita.
+5. **Seguridad:** rotar las claves compartidas durante el desarrollo (Supabase, Gmail y Gemini) y mover la clave de la billetera emisora a un servicio de gestión de secretos.
 
 ## Video About-the-Team
 Resumen, pauta de secuencias con timing (hh:mm:ss), cuadro representativo, URL Microsoft Stream y URL YouTube.
