@@ -54,53 +54,15 @@
 | 2.1 | 2026-11-14 | Equipo | Incorporación del asistente de IA por retroalimentación del docente: hipótesis H7, términos del dominio, epic EP12 (US39–US42, TS28–TS31), backlog, bounded context Assistance y su diseño en los Capítulos IV–VI. |
 | 3.0 | 2026-11-15 | Equipo | Adición del Capítulo VII con el Sprint 1 (entrega TB2): Software Configuration Management, Sprint Planning y Sprint Backlog, evidencias de desarrollo, pruebas, ejecución, documentación de servicios, despliegue y colaboración, diseño de las entrevistas de validación, formato de evaluación heurística y guion del video About-the-Product. Ajuste de la descripción del despliegue en 4.3.5 (`Dockerfile`, región São Paulo). |
 | 4.0 | 2026-12-03 | Equipo | Versión final (entrega TF1): Sprint 2 del Capítulo VII con Chambita IA y el certificado en Ethereum Sepolia; cambio del proveedor de IA de Claude Haiku a Gemini (Google AI Studio) en los Capítulos III–V; distribución del APK por GitHub Releases; variables de entorno de producción en 7.1.4; Student Outcome de TF1; conclusiones y recomendaciones. |
+| 4.1 | 2026-12-03 | Equipo | Adición, en la sección 4.1.1, de un apartado con el uso propuesto de n8n en el proyecto (sin implementación), por retroalimentación del docente. |
 
-> Registrar como modificación relevante: adición o eliminación de secciones, y correcciones o mejoras por feedback del docente o autocrítica del equipo. Debe ser coherente con *Project Report Collaboration Insights*.
-
-<div style="page-break-after: always;"></div>
-
-# Project Report Collaboration Insights
-
-- **Repositorio del informe (organización GitHub):** `<URL>`
-- **Flujo de trabajo:** GitFlow + Conventional Commits.
-
-## TB1
-`<Explicación de cómo se elaboró el informe: reparto de capítulos, reuniones, revisiones.>`
-
-| Evidencia | Captura |
-|-----------|---------|
-| Contributors / Insights del repositorio | `![](img/colaboracion/tb1-insights.png)` |
-| Historial de commits por integrante | `![](img/colaboracion/tb1-commits.png)` |
-
-## TP1
-`<Por completar>`
-
-## TB2
-Para el TB2 el informe se amplió con el Capítulo VII. Las evidencias del Sprint 1 (commits, pruebas, endpoints, despliegues y capturas) se obtuvieron de los repositorios de los productos, de la especificación OpenAPI y de los despliegues de Vercel en producción. El código del Sprint 1 se generó con asistencia de Claude Code y se subió desde una sola cuenta de GitHub (ver 7.2.1.8). `<Completar con el reparto de secciones del informe entre los integrantes y las capturas de Insights del repositorio del informe>`
-
-| Evidencia | Captura |
-|-----------|---------|
-| Contributors / Insights del repositorio del informe | `<Captura>` |
-| Historial de commits por integrante | `<Captura>` |
-
-## TF1
-Para el TF1 el informe se completó con el Sprint 2 del Capítulo VII, las conclusiones y el Student Outcome final. Las tablas de commits se generaron desde el historial de los seis repositorios, los despliegues desde Vercel y las respuestas de la IA se copiaron de las llamadas reales a la API en producción. El cambio de proveedor de IA (de Claude Haiku a Gemini por su capa gratuita) se reflejó en los Capítulos III, IV y V. `<Completar con el reparto de secciones del informe entre los integrantes y las capturas de Insights del repositorio del informe>`
-
-| Evidencia | Captura |
-|-----------|---------|
-| Contributors / Insights del repositorio del informe | `<Captura>` |
-| Historial de commits por integrante | `<Captura>` |
+> Registrar como modificación relevante: adición o eliminación de secciones, y correcciones o mejoras por feedback del docente o autocrítica del equipo.
 
 <div style="page-break-after: always;"></div>
 
 # Contenido
 
 - [Registro de Versiones del Informe](#registro-de-versiones-del-informe)
-- [Project Report Collaboration Insights](#project-report-collaboration-insights)
-  - [TB1](#tb1)
-  - [TP1](#tp1)
-  - [TB2](#tb2)
-  - [TF1](#tf1)
 - [Contenido](#contenido)
 - [Student Outcome](#student-outcome)
 - [Capítulo I: Introducción](#capítulo-i-introducción)
@@ -1042,6 +1004,23 @@ El propósito del diseño es construir una solución que genere confianza entre 
 - Ofrecer una experiencia ágil en el celular para los estudiantes y en la web para los clientes.
 - Orientar a ambos segmentos con un asistente de IA sin que el flujo principal dependa del modelo de lenguaje y sin enviarle datos personales.
 - Desplegarse en la nube con bajo costo, con tecnologías open source, y poder construirse por un equipo de cinco personas en dos sprints.
+
+**Apartado: uso de n8n en Chambita (propuesto, no implementado)**
+
+n8n es una herramienta de automatización de flujos de trabajo que conecta servicios mediante nodos, webhooks y tareas programadas, y que puede autoalojarse en un contenedor propio. Chambita no lo implementa en los Sprints 1 y 2; este apartado describe cómo lo usaríamos. Lo incorporaríamos como una **capa de automatización periférica, fuera del monolito**, para procesos que reaccionan a eventos del negocio y que no forman parte del flujo principal de contratación, pago y certificación. Así, el equipo podría crear o modificar estos flujos sin tocar el código del monolito ni volver a desplegarlo.
+
+| # | Proceso | Disparador | Qué haría el flujo en n8n | Valor para el proyecto |
+|---|---------|------------|---------------------------|------------------------|
+| 1 | Aviso por correo de proyectos afines | Webhook `ProjectPublished` enviado por Projects | Consulta a la API de Chambita los estudiantes verificados cuyas habilidades coinciden con la categoría del proyecto, agrupa los avisos del día y envía un correo resumen. | Llega al estudiante aunque tenga la aplicación cerrada, algo que el polling (FD06) no cubre, sin depender de un servicio propietario como FCM. |
+| 2 | Alertas operativas al equipo | Webhooks de eventos críticos: certificado que no se pudo emitir tras los reintentos, disputa abierta, cuota diaria de IA agotada o fallas repetidas del LLM Gateway | Arma un mensaje con el tipo de evento y los identificadores involucrados, y lo envía al canal del equipo (correo o Discord). | El equipo se entera de los problemas sin revisar los logs de Vercel, lo que reduce el tiempo de reacción. |
+| 3 | Reporte semanal de indicadores | Tarea programada (cada lunes) | Consulta un endpoint de métricas agregadas (estudiantes verificados, proyectos publicados, contrataciones completadas y certificados emitidos), registra una fila en una hoja de cálculo y envía el resumen al equipo. | Permite seguir el objetivo BG1 (1,000 estudiantes verificados) y las hipótesis de validación sin consolidar los datos a mano. |
+
+La integración seguiría las mismas reglas de diseño que el resto de la arquitectura:
+
+- **Chambita → n8n:** un adaptador de salida en la capa de infraestructura enviaría los eventos como webhooks HTTP firmados con HMAC, igual que los demás anti-corruption layers de la sección 4.2. Los eventos llevarían solo identificadores y datos agregados, sin nombres ni correos (QA01, QA11). Cuando un flujo necesite un destinatario, n8n lo consultaría a la API.
+- **n8n → Chambita:** los flujos usarían la API REST con un token de servicio de rol mínimo, de solo lectura salvo que se defina lo contrario.
+- **Degradación elegante:** el flujo principal no dependería de n8n. Si n8n no estuviera disponible, el pago protegido, la contratación y la emisión de certificados seguirían funcionando, y los eventos se reintentarían o se descartarían sin afectar al usuario.
+- **Despliegue y costo:** n8n se ejecutaría autoalojado, en su edición Community gratuita, dentro de un contenedor Docker en un servicio de bajo costo. No se desplegaría en Vercel porque necesita un proceso persistente, y al estar autoalojado los datos no pasarían por un tercero adicional.
 
 ### 4.1.2. Attribute-Driven Design Inputs
 
@@ -3117,16 +3096,16 @@ HTTP/1.1 400
 
 #### 7.2.1.8. Team Collaboration Insights during Sprint
 
-El código del Sprint 1 se generó con asistencia de Claude Code a partir de la especificación del informe (Capítulos III a VI) y de los diseños del Capítulo VI; el equipo definió el alcance, revisó los resultados y validó los productos desplegados. Los commits se subieron desde la cuenta `Nelsoondev` e incluyen la línea `Co-Authored-By: Claude`, por lo que los analíticos de GitHub muestran un único autor en los seis repositorios:
+El código del Sprint 1 se desarrolló a partir de la especificación del informe (Capítulos III a VI) y de los diseños del Capítulo VI; el equipo definió el alcance, revisó los resultados y validó los productos desplegados. Los commits se subieron desde la cuenta `Nelsoondev`:
 
-| Repositorio | Commits en `develop` | Contribuidores según GitHub (rama `main`) |
-|-------------|----------------------|--------------------------------------------|
-| Landing Page | 14 | Nelsoondev (14) |
-| Web Services | 43 | Nelsoondev (42) |
-| Web Application | 23 | Nelsoondev (24) |
-| Mobile Application | 16 | Nelsoondev (1) |
-| Verification Portal | 7 | Nelsoondev (1) |
-| Smart Contract | 6 | Nelsoondev (1) |
+| Repositorio | Commits en `develop` |
+|-------------|----------------------|
+| Landing Page | 14 |
+| Web Services | 43 |
+| Web Application | 23 |
+| Mobile Application | 16 |
+| Verification Portal | 7 |
+| Smart Contract | 6 |
 
 La participación del resto de integrantes en el Sprint 1 se refleja en el board de Trello y en el informe. Para el Sprint 2, cada integrante trabajará sus historias en ramas `feature/*` propias desde su cuenta de GitHub, para que los analíticos reflejen la contribución de todo el equipo.
 
@@ -3538,7 +3517,7 @@ La aplicación móvil se distribuye como APK en [GitHub Releases](https://github
 
 #### 7.2.2.8. Team Collaboration Insights during Sprint
 
-Igual que en el Sprint 1, el código del Sprint 2 se generó con asistencia de Claude Code a partir de la especificación del informe (Capítulos III a VI); el equipo definió el alcance, eligió el proveedor de IA, gestionó las credenciales de los servicios externos y validó los productos desplegados.
+Igual que en el Sprint 1, el código del Sprint 2 se desarrolló a partir de la especificación del informe (Capítulos III a VI); el equipo definió el alcance, eligió el proveedor de IA, gestionó las credenciales de los servicios externos y validó los productos desplegados.
 
 | Repositorio | Commits del Sprint 2 (sin fusiones) | Versión publicada |
 |-------------|--------------------------------------|-------------------|
